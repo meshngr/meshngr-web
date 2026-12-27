@@ -1211,7 +1211,7 @@ details.faq-item p {
   font-size: 14.5px;
   color: var(--cream-muted);
 }
-.story-cta-box {
+.story-page .story-cta-box {
   margin-top: 40px;
   padding: 26px 26px 24px;
   background: var(--navy-card);
@@ -1243,7 +1243,7 @@ details.faq-item p {
   .story-lead {
     font-size: 17px;
   }
-  .story-cta-box {
+  .story-page .story-cta-box {
     padding: 20px 18px;
   }
 }
