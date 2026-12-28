@@ -840,6 +840,7 @@
 
   function setupCard(card) {
     var da = document.documentElement.lang === 'da';
+    var de = document.documentElement.lang === 'de';
     var container = card.querySelector('[data-live-map-canvas]');
     var posterSvg = card.querySelector('.hop-poster svg.hop-svg');
     if (!container || !posterSvg) return;
@@ -889,6 +890,18 @@
             'CooperativeGesturesHandler.WindowsHelpText': 'Brug Ctrl + scroll for at zoome på kortet',
             'CooperativeGesturesHandler.MacHelpText': 'Brug ⌘ + scroll for at zoome på kortet',
             'CooperativeGesturesHandler.MobileHelpText': 'Brug to fingre til at flytte kortet',
+          } : de ? {
+            'CooperativeGesturesHandler.WindowsHelpText': 'Mit Strg + Scrollen die Karte zoomen',
+            'CooperativeGesturesHandler.MacHelpText': 'Mit ⌘ + Scrollen die Karte zoomen',
+            'CooperativeGesturesHandler.MobileHelpText': 'Karte mit zwei Fingern bewegen',
+            'NavigationControl.ZoomIn': 'Vergrößern',
+            'NavigationControl.ZoomOut': 'Verkleinern',
+            'NavigationControl.ResetBearing': 'Zum Drehen der Karte ziehen, zum Ausrichten nach Norden klicken',
+            'Map.Title': 'Karte',
+            'Marker.Title': 'Kartenmarkierung',
+            'AttributionControl.ToggleAttribution': 'Quellenangaben ein- oder ausblenden',
+            'AttributionControl.MapFeedback': 'Feedback zur Karte',
+            'Popup.Close': 'Popup schließen',
           } : undefined,
           attributionControl: false,
           dragRotate: false,
@@ -910,7 +923,7 @@
       var reset = document.createElement('button');
       reset.type = 'button';
       reset.className = 'live-map-reset';
-      reset.textContent = da ? 'Nulstil visning' : 'Reset view';
+      reset.textContent = da ? 'Nulstil visning' : de ? 'Ansicht zurücksetzen' : 'Reset view';
       reset.hidden = true;
       reset.addEventListener('click', function () {
         map.stop();
@@ -1122,7 +1135,7 @@
         card.classList.add('live-map-ready');
         container.removeAttribute('aria-hidden');
         container.setAttribute('role', 'region');
-        container.setAttribute('aria-label', da ? 'Interaktivt kort over ruten fra Kolding til Odense' : 'Interactive map of the route from Kolding to Odense');
+        container.setAttribute('aria-label', da ? 'Interaktivt kort over ruten fra Kolding til Odense' : de ? 'Interaktive Karte der Route von Kolding nach Odense' : 'Interactive map of the route from Kolding to Odense');
       }
       map.once('idle', showLive);
       map.on('error', function (e) {
