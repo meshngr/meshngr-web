@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:16:30Z",
+  "updated_at": "2026-12-28T06:08:40Z",
   "items": [
     {
       "id": 25,
@@ -38,10 +38,10 @@
       "milestone": null
     },
     {
-      "id": 35,
-      "title": "Multi-Radio Support (v1.0.3)",
+      "id": 28,
+      "title": "Support Meshtastic radios",
       "type": "Epic",
-      "state": "open",
+      "state": "closed",
       "labels": [
         "feature",
         "backlog",
@@ -50,52 +50,8 @@
       "milestone": null
     },
     {
-      "id": 36,
-      "title": "Multi-radio connection pool, saved radios registry & battery-safe reconnect",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 37,
-      "title": "Background listeners & cross-radio notifications",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 38,
-      "title": "Header Settings button & Quick Radio Switcher",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 39,
-      "title": "Radios Hub replacing the Connect screen",
-      "type": "Feature",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 28,
-      "title": "Support Meshtastic radios",
+      "id": 35,
+      "title": "Multi-Radio Support (v1.0.3)",
       "type": "Epic",
       "state": "closed",
       "labels": [
@@ -207,6 +163,50 @@
     {
       "id": 33,
       "title": "Two-way MeshCore ↔ Meshtastic USB flashing & post-flash setup",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 36,
+      "title": "Multi-radio connection pool, saved radios registry & battery-safe reconnect",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 37,
+      "title": "Background listeners & cross-radio notifications",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 38,
+      "title": "Header Settings button & Quick Radio Switcher",
+      "type": "Feature",
+      "state": "closed",
+      "labels": [
+        "feature",
+        "backlog"
+      ],
+      "milestone": null
+    },
+    {
+      "id": 39,
+      "title": "Radios Hub replacing the Connect screen",
       "type": "Feature",
       "state": "closed",
       "labels": [
