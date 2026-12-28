@@ -39,6 +39,12 @@ Anything placed in `docs/` is public on the website. Keep internal notes at the 
 
 The support page loads open issues in this repository labelled `bug` or `feature` through `docs/assets/site.js`. The GitHub API caches the list for about a minute.
 
+## Public roadmap
+
+The English, Danish and German Support pages load `docs/assets/roadmap.json`. A GitHub Action synchronizes this file from product issues. Public user-facing issues carry the `roadmap` label. Issues labeled `internal`, `private` or `wontfix` are excluded.
+
+Optional Danish and German translations are stored by issue number in `docs/assets/site.js`. New issues, or issues whose English title has changed, display their current GitHub title until a translation is added.
+
 ## Engineering notes
 
 Technical notes carried over from the app project live in [dev-notes/](dev-notes/). They sit outside `docs/`, so they are not published on meshngr.com, but they are readable on GitHub because this repository is public. Do not put secrets, signing details or private repository names in them.

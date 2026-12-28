@@ -202,25 +202,54 @@
   var lang = docLang === 'da' || docLang === 'de' ? docLang : 'en';
   var copy = {
     en: { loading: 'Loading roadmap…', empty: 'Nothing on the roadmap right now.', error: 'Could not load the roadmap right now.',
-      epics: 'Platforms & major initiatives', planned: 'Planned features', shipped: 'Recently shipped',
-      Epic: 'Platform', Feature: 'Feature', Bug: 'Fix', Task: 'Task', done: 'Shipped', updated: 'Updated' },
+      macSoon: 'Coming soon for Mac', platforms: 'Planned platforms', planned: 'Planned features',
+      shipped: 'Available now on iPhone', macAvailable: 'Available now on Mac', plannedBadge: 'Planned' },
     da: { loading: 'Henter køreplan…', empty: 'Der er intet på køreplanen lige nu.', error: 'Køreplanen kunne ikke hentes lige nu.',
-      epics: 'Platforme og større tiltag', planned: 'Planlagte funktioner', shipped: 'For nylig udgivet',
-      Epic: 'Platform', Feature: 'Funktion', Bug: 'Rettelse', Task: 'Opgave', done: 'Udgivet', updated: 'Opdateret' },
+      macSoon: 'Kommer snart til Mac', platforms: 'Planlagte platforme', planned: 'Planlagte funktioner',
+      shipped: 'Klar nu til iPhone', macAvailable: 'Klar nu til Mac', plannedBadge: 'Planlagt' },
     de: { loading: 'Roadmap wird geladen…', empty: 'Derzeit steht nichts auf der Roadmap.', error: 'Die Roadmap konnte gerade nicht geladen werden.',
-      epics: 'Plattformen & größere Vorhaben', planned: 'Geplante Funktionen', shipped: 'Kürzlich veröffentlicht',
-      Epic: 'Plattform', Feature: 'Funktion', Bug: 'Fehlerbehebung', Task: 'Aufgabe', done: 'Fertig', updated: 'Aktualisiert' }
+      macSoon: 'Bald für den Mac', platforms: 'Geplante Plattformen', planned: 'Geplante Funktionen',
+      shipped: 'Jetzt für iPhone verfügbar', macAvailable: 'Jetzt für den Mac verfügbar', plannedBadge: 'Geplant' }
   }[lang];
 
+  // Optional translations by GitHub issue number. New or renamed issues use their GitHub title.
+  var translations = {
+    20: { en: 'Manage your MeshCore helpers over radio', da: 'Administrér dine MeshCore-hjælpere via radio', de: 'Deine MeshCore-Helfer per Funk verwalten' },
+    21: { en: 'Update MeshCore mailbox firmware over radio', da: 'Opdatér firmware på MeshCore-postkasser via radio', de: 'Firmware von MeshCore-Briefkästen per Funk aktualisieren' },
+    22: { en: 'Update supported MeshCore radios over Bluetooth', da: 'Opdatér understøttede MeshCore-radioer via Bluetooth', de: 'Unterstützte MeshCore-Funkgeräte per Bluetooth aktualisieren' },
+    23: { en: 'Connect a radio to your Mac with a USB cable', da: 'Forbind en radio til din Mac med et USB-kabel', de: 'Ein Funkgerät per USB-Kabel mit deinem Mac verbinden' },
+    24: { en: 'Flash radio firmware from Meshtastic to MeshCore', da: 'Skift en radios firmware fra Meshtastic til MeshCore', de: 'Firmware eines Funkgeräts von Meshtastic auf MeshCore umstellen' },
+    25: { en: 'Android app', da: 'Android-app', de: 'Android-App' },
+    26: { en: 'Windows app', da: 'Windows-app', de: 'Windows-App' },
+    27: { en: 'Linux app', da: 'Linux-app', de: 'Linux-App' },
+    28: { en: 'Support for Meshtastic radios', da: 'Understøttelse af Meshtastic-radioer', de: 'Unterstützung für Meshtastic-Funkgeräte' },
+    33: { en: 'Install firmware and switch a radio between MeshCore and Meshtastic from your Mac', da: 'Installér firmware og skift en radio mellem MeshCore og Meshtastic fra din Mac', de: 'Firmware installieren und ein Funkgerät am Mac zwischen MeshCore und Meshtastic umstellen' },
+    35: { en: 'Use up to three radios at the same time', da: 'Brug op til tre radioer samtidig', de: 'Bis zu drei Funkgeräte gleichzeitig nutzen' },
+    40: { en: 'Meshngr for Mac', da: 'Meshngr til Mac', de: 'Meshngr für den Mac' },
+    41: { en: 'Built-in offline maps with street names, contacts and search', da: 'Indbyggede offlinekort med vejnavne, kontakter og søgning', de: 'Integrierte Offline-Karten mit Straßennamen, Kontakten und Suche' }
+  };
+
+  function cleanTitle(title) {
+    return String(title || '').replace(/^(Story|Epic|Feature|Task|Bug):\s*/i, '').trim();
+  }
+
+  function titleFor(item) {
+    if (item.title && typeof item.title === 'object') return item.title[lang] || item.title.en || '';
+    var title = cleanTitle(item.title);
+    var t = translations[item.id];
+    if (lang !== 'en' && t && t.en === title && t[lang]) return t[lang];
+    return title;
+  }
+
   function msg(text, state) {
-    board.innerHTML = '';
+    board.textContent = '';
     var p = document.createElement('p');
     p.className = 'support-board-status support-board-status--' + state;
     p.textContent = text;
     board.appendChild(p);
   }
 
-  function group(heading, items, kindFor) {
+  function group(heading, items, badgeText, done) {
     if (!items.length) return;
     var h = document.createElement('h3');
     h.className = 'roadmap-group-title';
@@ -230,15 +259,16 @@
     list.className = 'support-board-list';
     items.forEach(function (item) {
       var li = document.createElement('li');
-      li.className = 'support-board-item roadmap-item' + (item.state === 'closed' ? ' roadmap-item--done' : '');
+      li.className = 'support-board-item roadmap-item' + (done ? ' roadmap-item--done' : '');
+      li.setAttribute('data-roadmap-id', String(item.id));
       var row = document.createElement('div');
       row.className = 'support-board-row roadmap-row';
       var badge = document.createElement('span');
       badge.className = 'support-board-kind';
-      badge.textContent = kindFor(item);
+      badge.textContent = badgeText;
       var title = document.createElement('span');
       title.className = 'support-board-title roadmap-title';
-      title.textContent = item.title;
+      title.textContent = titleFor(item);
       row.appendChild(badge);
       row.appendChild(title);
       li.appendChild(row);
@@ -247,26 +277,47 @@
     board.appendChild(list);
   }
 
-  msg(copy.loading, 'loading');
   fetch('/assets/roadmap.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (data) {
-      var items = (data && data.items) || [];
+      var items = ((data && data.items) || []).filter(function (i) { return i && titleFor(i); });
       if (!items.length) { msg(copy.empty, 'empty'); return; }
-      var kind = function (i) { return copy[i.type] || copy.Feature; };
-      board.innerHTML = '';
-      group(copy.epics, items.filter(function (i) { return i.type === 'Epic' && i.state === 'open'; }), kind);
-      group(copy.planned, items.filter(function (i) { return i.type !== 'Epic' && i.state === 'open'; }), kind);
-      group(copy.shipped, items.filter(function (i) { return i.state === 'closed'; }), function () { return copy.done; });
-      if (data.updated_at) {
-        var d = new Date(data.updated_at);
-        if (!isNaN(d)) {
-          var p = document.createElement('p');
-          p.className = 'roadmap-updated';
-          p.textContent = copy.updated + ' ' + d.toLocaleDateString(lang === 'da' ? 'da-DK' : lang === 'de' ? 'de-DE' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
-          board.appendChild(p);
+
+      // Mac-only development can be finished before the Mac app clears Apple review.
+      // Close the Mac release issue (#40) only once the Mac app is publicly available.
+      var macRelease = items.filter(function (i) { return i.id === 40; })[0];
+      var macLive = !!macRelease && macRelease.state === 'closed';
+      var groups = { macSoon: [], platforms: [], planned: [], shipped: [], macAvailable: [] };
+      var order = [40, 23, 33, 24, 25, 26, 27, 41, 28, 35, 22, 20, 21];
+      items = items.slice().sort(function (a, b) {
+        var ai = order.indexOf(a.id), bi = order.indexOf(b.id);
+        if (ai !== -1 && bi !== -1) return ai - bi;
+        if (ai !== -1) return -1;
+        if (bi !== -1) return 1;
+        return (a.id || 0) - (b.id || 0);
+      });
+
+      items.forEach(function (item) {
+        var title = typeof item.title === 'string' ? item.title : '';
+        var isMac = [23, 24, 33, 40].indexOf(item.id) !== -1 ||
+          /\b(mac|macos|mac app store)\b/i.test(title);
+        if (isMac) {
+          groups[macLive && item.state === 'closed' ? 'macAvailable' : 'macSoon'].push(item);
+        } else if (item.state === 'closed' || item.state === 'available') {
+          groups.shipped.push(item);
+        } else if ([25, 26, 27].indexOf(item.id) !== -1 || item.group === 'platforms') {
+          groups.platforms.push(item);
+        } else {
+          groups.planned.push(item);
         }
-      }
+      });
+
+      board.textContent = '';
+      group(copy.macSoon, groups.macSoon, 'Mac', false);
+      group(copy.platforms, groups.platforms, copy.plannedBadge, false);
+      group(copy.planned, groups.planned, copy.plannedBadge, false);
+      group(copy.shipped, groups.shipped, 'iPhone', false);
+      group(copy.macAvailable, groups.macAvailable, 'Mac', false);
     })
     .catch(function () { msg(copy.error, 'error'); });
 })();
