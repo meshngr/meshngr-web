@@ -1,219 +1,94 @@
 {
-  "updated_at": "2026-12-28T06:08:40Z",
   "items": [
     {
-      "id": 25,
-      "title": "Android app",
-      "type": "Epic",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog",
-        "epic"
-      ],
-      "milestone": null
+      "group": "upcoming",
+      "state": "upcoming",
+      "title": {
+        "en": "Meshngr for Mac",
+        "da": "Meshngr til Mac",
+        "de": "Meshngr für den Mac"
+      }
     },
     {
-      "id": 26,
-      "title": "Windows app",
-      "type": "Epic",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog",
-        "epic"
-      ],
-      "milestone": null
+      "group": "upcoming",
+      "state": "upcoming",
+      "title": {
+        "en": "Connect a radio to your Mac with a USB cable",
+        "da": "Forbind en radio til din Mac med et USB-kabel",
+        "de": "Ein Funkgerät per USB-Kabel mit deinem Mac verbinden"
+      }
     },
     {
-      "id": 27,
-      "title": "Linux app",
-      "type": "Epic",
-      "state": "open",
-      "labels": [
-        "feature",
-        "backlog",
-        "epic"
-      ],
-      "milestone": null
+      "group": "upcoming",
+      "state": "upcoming",
+      "title": {
+        "en": "Install firmware and switch a radio between MeshCore and Meshtastic from your Mac",
+        "da": "Installér firmware og skift en radio mellem MeshCore og Meshtastic fra din Mac",
+        "de": "Firmware installieren und ein Funkgerät am Mac zwischen MeshCore und Meshtastic umstellen"
+      }
     },
     {
-      "id": 28,
-      "title": "Support Meshtastic radios",
-      "type": "Epic",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog",
-        "epic"
-      ],
-      "milestone": null
+      "group": "platforms",
+      "state": "planned",
+      "title": {
+        "en": "Android app",
+        "da": "Android-app",
+        "de": "Android-App"
+      }
     },
     {
-      "id": 35,
-      "title": "Multi-Radio Support (v1.0.3)",
-      "type": "Epic",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog",
-        "epic"
-      ],
-      "milestone": null
+      "group": "platforms",
+      "state": "planned",
+      "title": {
+        "en": "Windows app",
+        "da": "Windows-app",
+        "de": "Windows-App"
+      }
     },
     {
-      "id": 20,
-      "title": "Repeater over-the-air admin (config + firmware)",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
+      "group": "platforms",
+      "state": "planned",
+      "title": {
+        "en": "Linux app",
+        "da": "Linux-app",
+        "de": "Linux-App"
+      }
     },
     {
-      "id": 21,
-      "title": "Room server over-the-air firmware update",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
+      "group": "available",
+      "state": "available",
+      "title": {
+        "en": "Built-in offline maps with street names, contacts and search",
+        "da": "Indbyggede offlinekort med vejnavne, kontakter og søgning",
+        "de": "Integrierte Offline-Karten mit Straßennamen, Kontakten und Suche"
+      }
     },
     {
-      "id": 22,
-      "title": "Companion radio over-the-air firmware update",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
+      "group": "available",
+      "state": "available",
+      "title": {
+        "en": "Use MeshCore and Meshtastic radios, up to three at the same time",
+        "da": "Brug MeshCore- og Meshtastic-radioer, med op til tre forbundet samtidig",
+        "de": "MeshCore- und Meshtastic-Funkgeräte nutzen, bis zu drei gleichzeitig"
+      }
     },
     {
-      "id": 23,
-      "title": "Connect MeshCore radio via USB on macOS",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
+      "group": "available",
+      "state": "available",
+      "title": {
+        "en": "Update supported MeshCore radios over Bluetooth",
+        "da": "Opdatér understøttede MeshCore-radioer via Bluetooth",
+        "de": "Unterstützte MeshCore-Funkgeräte per Bluetooth aktualisieren"
+      }
     },
     {
-      "id": 24,
-      "title": "Flash radio firmware from Meshtastic to MeshCore",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 29,
-      "title": "Meshtastic clean-room protocol codec & BLE/USB transports",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 30,
-      "title": "Meshtastic messaging, channels & network indicator UX",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 31,
-      "title": "Meshtastic nodes, map pins, Traceroute Ping & coverage",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 32,
-      "title": "Meshtastic radio settings, onboarding & admin",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 33,
-      "title": "Two-way MeshCore ↔ Meshtastic USB flashing & post-flash setup",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 36,
-      "title": "Multi-radio connection pool, saved radios registry & battery-safe reconnect",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 37,
-      "title": "Background listeners & cross-radio notifications",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 38,
-      "title": "Header Settings button & Quick Radio Switcher",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
-    },
-    {
-      "id": 39,
-      "title": "Radios Hub replacing the Connect screen",
-      "type": "Feature",
-      "state": "closed",
-      "labels": [
-        "feature",
-        "backlog"
-      ],
-      "milestone": null
+      "group": "available",
+      "state": "available",
+      "title": {
+        "en": "Manage your MeshCore helpers and mailboxes over radio",
+        "da": "Administrér dine MeshCore-hjælpere og postkasser via radio",
+        "de": "Deine MeshCore-Helfer und Briefkästen per Funk verwalten"
+      }
     }
   ]
 }
