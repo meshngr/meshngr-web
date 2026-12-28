@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Kom i gang med Meshngr</title>
-  <meta name="description" content="Trin-for-trin-guide til Meshngr: MeshCore Companion-flashing, Bluetooth-parring, kontakter, grupper, hjælpere og offline-kort." />
+  <meta name="description" content="Trin-for-trin-guide til Meshngr: kom i gang med Meshtastic eller MeshCore, par via Bluetooth, tilføj kontakter og grupper, og brug hjælpere og offlinekort." />
   <link rel="canonical" href="https://meshngr.com/dk/kom-i-gang/" />
   <link rel="alternate" hreflang="en" href="https://meshngr.com/getting-started/" />
   <link rel="alternate" hreflang="da" href="https://meshngr.com/dk/kom-i-gang/" />
@@ -16,12 +16,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Meshngr" />
   <meta property="og:title" content="Kom i gang med Meshngr" />
-  <meta property="og:description" content="Trin-for-trin-guide til Meshngr: MeshCore Companion-flashing, Bluetooth-parring, kontakter, grupper, hjælpere og offline-kort." />
+  <meta property="og:description" content="Trin-for-trin-guide til Meshngr: kom i gang med Meshtastic eller MeshCore, par via Bluetooth, tilføj kontakter og grupper, og brug hjælpere og offlinekort." />
   <meta property="og:url" content="https://meshngr.com/dk/kom-i-gang/" />
   <meta property="og:image" content="https://meshngr.com/assets/og-card.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Kom i gang med Meshngr" />
-  <meta name="twitter:description" content="Trin-for-trin-guide til Meshngr: MeshCore Companion-flashing, Bluetooth-parring, kontakter, grupper, hjælpere og offline-kort." />
+  <meta name="twitter:description" content="Trin-for-trin-guide til Meshngr: kom i gang med Meshtastic eller MeshCore, par via Bluetooth, tilføj kontakter og grupper, og brug hjælpere og offlinekort." />
   <meta name="twitter:image" content="https://meshngr.com/assets/og-card.jpg" />
   <link rel="stylesheet" href="/assets/site.css?v=20261222r" />
 </head>
@@ -62,11 +62,21 @@
     <p class="section-lead">Fra parring og kontakter til grupper, hjælpere og offline-kort.</p>
   </div>
 
+  <section id="meshtastic" class="card" style="margin-bottom:32px;">
+    <h2>Hurtig start med Meshtastic</h2>
+    <ol style="margin:16px 0;padding-left:22px;color:#C5D0E3;line-height:1.7;">
+      <li><strong>Behold din firmware.</strong> Lad din Meshtastic-radio være, som den er. Du behøver ikke at flashe den.</li>
+      <li><strong>Par radioen, og vælg region.</strong> Tænd radioen, og forbind til den i Meshngr via Bluetooth. Meshngr genkender selv Meshtastic. Hvis radioen endnu ikke har en region, skal du vælge en, når appen spørger, for eksempel <strong>EU_868</strong> (Europa 868 MHz) i Danmark og resten af Europa.</li>
+      <li><strong>Deltag i eller del en gruppe.</strong> Tryk på <em>+</em> på Hjem, og indsæt det Meshtastic-kanallink, du har fået, for at deltage i en gruppe. Hvis du vil dele din egen, skal du åbne <em>Indstillinger → Radio</em> og trykke på <em>Kopiér gruppelink</em>. Du kan også skrive på den offentlige kanal eller tilføje personer fra <em>Fundet i nærheden</em>.</li>
+    </ol>
+    <p>Læs mere om Meshtastic og understøttede radioer: <a href="https://meshtastic.org/" target="_blank" rel="noopener">meshtastic.org</a>. Hvis du skal installere Meshtastic på en ny radio, kan du bruge <a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">flasher.meshtastic.org</a>.</p>
+  </section>
   <div class="guide-step">
     <div>
       <span class="step-num">1</span>
-      <h3>Klargør og flash din radio (MeshCore Companion)</h3>
-      <p style="margin:0;color:#C5D0E3;">Du skal bruge en LoRa-radio, der kører MeshCore <strong>Companion (Bluetooth)</strong>-firmware. Se listen over understøttede radioer på <a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a>, tilslut din radio via USB på en computer, åbn <a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">flasher.meshcore.io</a>, og vælg <em>Companion</em>-firmwaren til din model. Læs mere på <a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a> (<a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">FAQ</a>). Lad radioen helt op før brug.</p>
+      <h3>Gør din radio klar</h3>
+      <p style="margin:0 0 12px;color:#C5D0E3;">Bruger du allerede Meshtastic? Behold din nuværende firmware, og gå direkte til parring. Til MeshCore skal du bruge Companion (Bluetooth)-firmware. Alle i din gruppe skal bruge det samme netværk og de samme radioindstillinger.</p>
+      <p style="margin:0;color:#C5D0E3;">Til MeshCore skal du bruge en LoRa-radio, der kører MeshCore <strong>Companion (Bluetooth)</strong>-firmware. Se listen over understøttede radioer på <a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a>, tilslut din radio via USB på en computer, åbn <a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">flasher.meshcore.io</a>, og vælg <em>Companion</em>-firmwaren til din model. Læs mere på <a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a> (<a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">FAQ</a>). Lad radioen helt op før brug.</p>
       <div class="hardware-picks" style="margin-top:16px;padding:16px 18px;border:1px solid rgba(255,122,26,0.35);border-radius:12px;background:rgba(255,122,26,0.06);">
         <p style="margin:0 0 8px;color:#FFFFFF;font-weight:600;">Mangler du en radio? Disse leveres med MeshCore installeret:</p>
         <ul style="margin:0 0 10px;padding-left:20px;color:#C5D0E3;line-height:1.6;">
@@ -85,7 +95,9 @@
     <div>
       <span class="step-num">2</span>
       <h3>Klargør radioen i appen (velkomstguide og parring)</h3>
-      <p style="margin:0;color:#C5D0E3;"><a href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Hent Meshngr</a> på din iPhone (eller tryk <em>Prøv uden radio (testradio)</em> for at afprøve appen først). Tænd radioen, hold den tæt på telefonen, giv Bluetooth-tilladelse, vælg den under <em>Radioer i nærheden</em> og tryk <em>Forbind</em>. Vælg dit navn – Meshngr beholder radioens egne indstillinger. En radio uden indstillinger får den forudindstilling, der passer til, hvor du er (EU/UK 869,618 MHz i Europa). Første gang en ny radio forbindes, kan du på skærmen Radioindstillinger tjekke radionavn, frekvensforudindstilling, Mesh-region og deling af placering. Tryk Gem eller Spring over – du kan ændre det hele senere i Indstillinger.</p>
+      <p style="margin:0;color:#C5D0E3;"><a href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Hent Meshngr</a> på din iPhone (eller tryk <em>Prøv uden radio (testradio)</em> for at afprøve appen først). Tænd radioen, hold den tæt på telefonen, giv Bluetooth-tilladelse, vælg den under <em>Radioer i nærheden</em> og tryk <em>Forbind</em>. Vælg dit navn – Meshngr beholder radioens egne indstillinger. En MeshCore-radio uden indstillinger får den forudindstilling, der passer til, hvor du er (EU/UK 869,618 MHz i Europa). Første gang en ny radio forbindes, kan du på skærmen Radioindstillinger tjekke radionavn, frekvensforudindstilling, Mesh-region og deling af placering. Tryk Gem eller Spring over – du kan ændre det hele senere i Indstillinger.</p>
+      <p style="margin:12px 0 0;color:#C5D0E3;">Meshngr genkender selv MeshCore og Meshtastic. Hvis din Meshtastic-radio endnu ikke har en region, beder Meshngr dig vælge en, for eksempel EU_868 i Danmark.</p>
+      <p style="margin:12px 0 0;color:#C5D0E3;"><strong>Bruger du flere radioer?</strong> Tilføj en radio mere under Radioer. Din iPhone kan være forbundet til op til 3 Bluetooth-radioer samtidig. Meshngr husker dine radioer og genopretter automatisk forbindelsen til dem, hvor Forbind automatisk er slået til.</p>
     </div>
     <div class="phone-frame" data-bumper="yellow"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/da/04-wizard-pairing.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Klargør radioen i appen (velkomstguide og parring)" /></div></div>
   </div>
@@ -93,7 +105,7 @@
     <div>
       <span class="step-num">3</span>
       <h3>Find og godkend kontakter</h3>
-      <p style="margin:0;color:#C5D0E3;">Nye radioer i nærheden vises under <em>Fundet i nærheden</em> på hjemmeskærmen. Godkend dem du kender, eller scan hinandens QR-kode for at tilføje kontakter direkte.</p>
+      <p style="margin:0;color:#C5D0E3;">Nye radioer i nærheden vises under <em>Fundet i nærheden</em> på hjemmeskærmen. Godkend dem du kender, eller scan hinandens QR-kode på MeshCore for at tilføje kontakter direkte. På Meshtastic kan du også tilføje en kontakt ved at indtaste et radio-ID eller et kontaktlink.</p>
     </div>
     <div class="phone-frame" data-bumper="green"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/da/01-home.jpg?v=20261216a" width="440" height="956" loading="lazy" alt="Find og godkend kontakter" /></div></div>
   </div>
@@ -102,6 +114,7 @@
       <span class="step-num">4</span>
       <h3>Opret og del grupper</h3>
       <p style="margin:0;color:#C5D0E3;">Tryk på <em>+</em> på hjemmeskærmen for at oprette eller deltage i en gruppe til venner eller naboer. Send din første besked og følg status: <em>Sender…</em> → <em>Sendt</em> → <em>Fanget af hjælper</em> → <em>Leveret</em>.</p>
+      <p style="margin:12px 0 0;color:#C5D0E3;">På Meshtastic skal du trykke på <em>Kopiér gruppelink</em> under <em>Indstillinger → Radio</em> for at dele en gruppe. Indsæt et Meshtastic-kanallink, når du tilføjer en gruppe, for at deltage.</p>
     </div>
     <div class="phone-frame" data-bumper="red"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/da/02-group-chat.jpg?v=20261216a" width="440" height="956" loading="lazy" alt="Opret og del grupper" /></div></div>
   </div>
@@ -109,11 +122,16 @@
     <div>
       <span class="step-num">5</span>
       <h3>Forbind via hjælpere og offline-kort</h3>
-      <p style="margin:0;color:#C5D0E3;">Åbn kortet fra knappen øverst til højre. Meshngr henter automatisk dit nærområde med vejnavne og offline-søgning, viser godkendte kontakter og lokale hjælpere (repeatere) på kortet, og lader dig se beskedens rute.</p>
+      <p style="margin:0;color:#C5D0E3;">Åbn kortet fra knappen øverst til højre. Meshngr henter automatisk dit nærområde med vejnavne og offline-søgning, viser godkendte kontakter og lokale hjælpere (repeatere) på kortet, og lader dig se beskedens rute. Hvis du vil angive din egen radios placering, skal du åbne Indstillinger og vælge et punkt på kortet.</p>
     </div>
     <div class="phone-frame" data-bumper="orange"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/da/03-offline-map.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Forbind via hjælpere og offline-kort" /></div></div>
   </div>
 
+  <section id="firmware" style="padding-top:36px;">
+    <h2>Opdatér din MeshCore-radio</h2>
+    <p style="margin-top:16px;color:#C5D0E3;">Du kan opdatere understøttede MeshCore-radioer med nRF52-chip, fx Seeed T1000-E, direkte fra din iPhone via Bluetooth. Forbind radioen, åbn <em>Indstillinger → Radio</em>, og tryk på <em>Tjek for radioopdatering</em>. Hold radioen tæt på telefonen, indtil opdateringen er færdig. Hvis en opdatering bliver afbrudt, kan du gendanne radioen via Bluetooth.</p>
+    <p style="color:#C5D0E3;">På iPhone kan Meshngr tjekke, om der findes nyere Meshtastic-firmware, men du kan ikke installere Meshtastic-firmware eller opdatere MeshCore på ESP32-radioer fra iPhone.</p>
+  </section>
   <section style="padding-top:36px;">
     <h2>Gode råd til bedste rækkevidde</h2>
     <div class="grid-2" style="margin-top:16px;">
@@ -133,18 +151,18 @@
     <div class="faq-list" style="margin-top:16px;">
       <details class="faq-item">
         <summary>Radioen bliver ikke fundet ved parring</summary>
-        <p>Tjek at radioen er tændt, opladet og kører MeshCore Companion (Bluetooth)-firmware. Sørg for at Bluetooth er slået til på telefonen, og giv Meshngr Bluetooth-tilladelse i Indstillinger.</p>
+        <p>Tjek at radioen er tændt, opladet og kører MeshCore Companion (Bluetooth)- eller Meshtastic-firmware. Sørg for at Bluetooth er slået til på telefonen, og giv Meshngr Bluetooth-tilladelse i Indstillinger.</p>
       </details>
       <details class="faq-item">
         <summary>Beskeder bliver ikke leveret</summary>
-        <p>Flyt radioen tættere på et vindue eller højere op, og tjek at begge radioer bruger samme forudindstilling (EU/UK Narrow 869,618 MHz). Tryk på "Fortæl alle, at jeg er her" under Indstillinger, hvis du lige har flyttet dig.</p>
+        <p>Flyt radioen tættere på et vindue eller højere op. Sørg for, at begge radioer bruger samme netværk og samme radioindstillinger. Meshtastic-radioer bruger ofte LongFast og i Europa regionen EU_868; MeshCore-radioer i Europa bruger ofte EU/UK Narrow 869,618 MHz. MeshCore og Meshtastic kan ikke sende beskeder til hinanden. Tryk på "Fortæl alle, at jeg er her" under Indstillinger, hvis du lige har flyttet dig.</p>
       </details>
       <details class="faq-item">
         <summary>Batteriet løber hurtigere tør end forventet</summary>
         <p>Løbende GPS-sporing bruger mere strøm på radioen. Brug telefonens placering mens appen er åben (standard i Meshngr), så din radio holder strøm i flere dage.</p>
       </details>
     </div>
-    <p class="disclaimer-note">Meshngr er en uafhængig app og er ikke tilknyttet MeshCore-projektet. MeshCore er open source udviklet af dets fællesskab.</p>
+    <p class="disclaimer-note">Meshngr er en uafhængig app og er ikke tilknyttet MeshCore- eller Meshtastic-projekterne. Begge er open source-projekter, som deres fællesskaber udvikler.</p>
   </section>
 </main>
 
@@ -169,10 +187,12 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>MeshCore-ressourcer</h4>
+        <h4>MeshCore- og Meshtastic-ressourcer</h4>
         <ul>
           <li><a href="https://meshcore.io/" target="_blank" rel="noopener">MeshCore-projektsiden (understøttede radioer)</a></li>
           <li><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">MeshCore web-flasher (Companion)</a></li>
+          <li><a href="https://meshtastic.org/" target="_blank" rel="noopener">Meshtastic-projektsiden</a></li>
+          <li><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">Meshtastic web-flasher</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ og dokumentation</a></li>
         </ul>
@@ -187,7 +207,7 @@
     </div>
     <div class="footer-bottom">
       <span>© Meshngr</span>
-      <span>Meshngr er en uafhængig app og er ikke tilknyttet MeshCore-projektet. MeshCore er open source udviklet af dets fællesskab.</span>
+      <span>Meshngr er en uafhængig app og er ikke tilknyttet MeshCore- eller Meshtastic-projekterne. Begge er open source-projekter, som deres fællesskaber udvikler.</span>
     </div>
   </div>
 </footer>

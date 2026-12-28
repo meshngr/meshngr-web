@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Meshngr – Nachrichten, die ankommen, wenn das Mobilnetz nicht mitspielt</title>
-  <meta name="description" content="Private Nachrichten und Offline-Karten über LoRa-Funkgeräte mit MeshCore Companion-Firmware. Keine Konten, keine Server, keine Mobilfunkmasten." />
+  <meta name="description" content="Einfache, private Nachrichten und Offline-Karten über LoRa-Funkgeräte mit MeshCore oder Meshtastic. Keine Konten, keine Server, kein Mobilfunknetz." />
   <link rel="canonical" href="https://meshngr.com/de/" />
   <link rel="alternate" hreflang="en" href="https://meshngr.com/" />
   <link rel="alternate" hreflang="da" href="https://meshngr.com/dk/" />
@@ -16,12 +16,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Meshngr" />
   <meta property="og:title" content="Meshngr – Nachrichten, die ankommen, wenn das Mobilnetz nicht mitspielt" />
-  <meta property="og:description" content="Private Nachrichten und Offline-Karten über LoRa-Funkgeräte mit MeshCore Companion-Firmware. Keine Konten, keine Server, keine Mobilfunkmasten." />
+  <meta property="og:description" content="Einfache, private Nachrichten und Offline-Karten über LoRa-Funkgeräte mit MeshCore oder Meshtastic. Keine Konten, keine Server, kein Mobilfunknetz." />
   <meta property="og:url" content="https://meshngr.com/de/" />
   <meta property="og:image" content="https://meshngr.com/assets/og-card.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Meshngr – Nachrichten, die ankommen, wenn das Mobilnetz nicht mitspielt" />
-  <meta name="twitter:description" content="Private Nachrichten und Offline-Karten über LoRa-Funkgeräte mit MeshCore Companion-Firmware. Keine Konten, keine Server, keine Mobilfunkmasten." />
+  <meta name="twitter:description" content="Einfache, private Nachrichten und Offline-Karten über LoRa-Funkgeräte mit MeshCore oder Meshtastic. Keine Konten, keine Server, kein Mobilfunknetz." />
   <meta name="twitter:image" content="https://meshngr.com/assets/og-card.jpg" />
   <link rel="stylesheet" href="/assets/site.css?v=20261222r" />
 </head>
@@ -62,7 +62,7 @@
       <div>
         <span class="eyebrow">Mesh-Nachrichten ohne Netz</span>
         <h1>Nachrichten, die ankommen, wenn das Mobilnetz nicht mitspielt</h1>
-        <p class="hero-sub">Schreib Freunden und Nachbarn über kleine LoRa-Funkgeräte – ohne Konten, ohne Server, ohne Mobilfunkmasten.</p>
+        <p class="hero-sub">Schreib Freunden und Nachbarn über kleine LoRa-Funkgeräte – ohne Konten, ohne Server, ohne Mobilfunkmasten. Funktioniert mit MeshCore- und Meshtastic-Funkgeräten.</p>
         <div class="cta-row hero-cta">
           <a class="btn-primary hero-btn" href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Im App Store laden</a>
           <a class="btn-secondary hero-btn" href="/demo/?lang=de">Live-Demo testen</a>
@@ -219,7 +219,7 @@
         <div class="card">
           <span class="step-num">1</span>
           <h3>Funkgerät einrichten</h3>
-          <p>Schalte dein MeshCore Companion-Funkgerät ein, halte es nah an dein Telefon und kopple es in drei geführten Schritten.</p>
+          <p>Schalte dein MeshCore- oder Meshtastic-Funkgerät ein, halte es nah an dein Telefon und kopple es in drei geführten Schritten.</p>
         </div>
 <div class="card">
           <span class="step-num">2</span>
@@ -346,31 +346,67 @@
     </div>
   </section>
 
+<!-- New in 1.0.3 -->
+<section class="reveal" id="new-in-1-0-3">
+  <div class="container">
+    <div class="section-head">
+      <h2>Neu in Meshngr 1.0.3</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>MeshCore und Meshtastic</h3>
+        <p>Verbinde ein MeshCore- oder Meshtastic-Funkgerät per Bluetooth und behalte die vorhandene Firmware. Meshngr erkennt das Netz automatisch. Bei Meshtastic kannst du im öffentlichen Kanal schreiben, private Nachrichten senden, Gruppen erstellen und Funkgeräte in der Nähe auf der Karte sehen.</p>
+      </div>
+      <div class="card">
+        <h3>Mehrere Funkgeräte gleichzeitig</h3>
+        <p>Verbinde bis zu 3 Bluetooth-Funkgeräte gleichzeitig mit deinem iPhone, in jeder Kombination aus MeshCore und Meshtastic. Wechsle sofort zwischen ihnen, ohne die anderen zu trennen, und erhalte Mitteilungen von allen verbundenen Funkgeräten.</p>
+      </div>
+      <div class="card">
+        <h3>MeshCore per Bluetooth aktualisieren</h3>
+        <p>Aktualisiere unterstützte MeshCore-Funkgeräte mit nRF52-Chip, etwa das Seeed T1000-E, direkt von deinem iPhone aus per Bluetooth. Wähle eine Firmware-Version, installiere sie erneut oder kehre zu einer früheren Version zurück.</p>
+      </div>
+      <div class="card">
+        <h3>Helfer und Briefkästen aus der Ferne verwalten</h3>
+        <p>Mit dem Admin-Passwort kannst du die Einstellungen eines MeshCore-Helfers per Funk prüfen und ändern, darunter Name, Standort und Sendeleistung. Du kannst auch die Firmware eines MeshCore-Briefkastens prüfen und Helfer sowie Briefkästen aus der Ferne neu starten.</p>
+      </div>
+      <div class="card">
+        <h3>Standort und Signalstärke</h3>
+        <p>Lege den Standort deines MeshCore- oder Meshtastic-Funkgeräts fest, indem du einen Punkt auf der Karte auswählst. Sieh dir an, wie sich die Signalstärke von Helfern in der Nähe in den letzten zwei Stunden verändert hat.</p>
+      </div>
+      <div class="card">
+        <h3>Gruppen und Briefkästen entfernen</h3>
+        <p>Lösche Gruppen, die du nicht mehr nutzt, bei MeshCore und Meshtastic, und entferne MeshCore-Briefkästen von deinem Funkgerät. Ihre Nachrichten werden von deinem Gerät gelöscht. Einem entfernten Briefkasten kannst du später wieder beitreten.</p>
+      </div>
+    </div>
+  </div>
+</section>
   <!-- 6. Das brauchst du + official MeshCore-Ressourcen -->
   <section class="reveal" id="what-you-need">
     <div class="container">
       <div class="section-head">
         <h2>Das brauchst du</h2>
-        <p class="section-lead">Ein iPhone und ein LoRa-Funkgerät mit MeshCore Companion (Bluetooth)-Firmware. Meshngr behält die Einstellungen deines Funkgeräts bei. Ein Funkgerät ohne Einstellungen bekommt die passende Voreinstellung für deinen Standort, etwa EU/UK 869,618 MHz in Europa.</p>
+        <p class="section-lead">Ein iPhone und ein LoRa-Funkgerät mit Bluetooth und MeshCore Companion oder Meshtastic. Meshngr behält die vorhandenen Einstellungen deines Funkgeräts bei und hilft dir, ein noch nicht eingerichtetes Funkgerät einzurichten. Ein Funkgerät reicht für den Anfang. Du kannst später weitere hinzufügen.</p>
       </div>
       <div class="grid-2">
         <div class="card">
           <h3>LoRa-Funkgerät + iPhone</h3>
-          <p>Nutze ein unterstütztes LoRa-Funkgerät mit MeshCore Companion (Bluetooth)-Firmware. Es passt in die Tasche oder den Rucksack und hält tagelang – ohne SIM-Karte, Abo oder Konto.</p>
+          <p>Nutze ein unterstütztes LoRa-Funkgerät mit MeshCore Companion (Bluetooth)- oder Meshtastic-Firmware. Es passt in die Tasche oder den Rucksack und hält tagelang – ohne SIM-Karte, Abo oder Konto.</p>
           <p style="margin-top:12px;">
-            <a href="/de/erste-schritte/">Lies unsere Schritt-für-Schritt-Anleitung zu Einrichtung und Flashing →</a>
+            <a href="/de/erste-schritte/">Lies unsere Schritt-für-Schritt-Anleitung zur Einrichtung →</a>
           </p>
         </div>
         <div class="card">
-          <h3>Offizielle MeshCore-Ressourcen</h3>
+          <h3>Offizielle MeshCore- und Meshtastic-Ressourcen</h3>
           <ul class="resource-list">
             <li><strong><a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a></strong> — Die offizielle MeshCore-Projektseite und die Liste unterstützter LoRa-Funkgeräte.</li>
             <li><strong><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">flasher.meshcore.io</a></strong> — Offizieller Web-Flasher im Browser. Wähle die <em>Companion</em> (Bluetooth)-Firmware für dein Gerät.</li>
             <li><strong><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></strong> &amp; <a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">FAQ</a> — Quellcode, Releases und Community-FAQ.</li>
+            <li><strong><a href="https://meshtastic.org/" target="_blank" rel="noopener">meshtastic.org</a></strong> — Die offizielle Meshtastic-Projektseite und die Liste unterstützter Funkgeräte.</li>
+            <li><strong><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">flasher.meshtastic.org</a></strong> — Offizieller Meshtastic Web-Flasher, um Meshtastic-Firmware von einem Computer aus zu installieren.</li>
           </ul>
         </div>
       </div>
-      <p class="disclaimer-note">Meshngr ist eine unabhängige App und nicht mit dem MeshCore-Projekt verbunden. MeshCore ist Open Source und wird von seiner Community entwickelt.</p>
+      <p class="disclaimer-note">Meshngr ist eine unabhängige App und steht in keiner Verbindung zu den Projekten MeshCore oder Meshtastic. Beide sind Open-Source-Projekte ihrer Communities.</p>
     </div>
   </section>
 
@@ -396,19 +432,23 @@
         </details>
 <details class="faq-item">
           <summary>Was ist Mesh?</summary>
-          <p>Mesh ist der öffentliche Kanal, den alle mit denselben Funkeinstellungen hören. Er liegt oben auf Start in einem eigenen Bereich. Halte ihn gedrückt, um ihn auf Mute zu setzen oder eine Mesh-Region zu wählen.</p>
+          <p>Mesh ist der öffentliche Kanal, den alle mit denselben Funkeinstellungen hören. Er liegt oben auf Start in einem eigenen Bereich. Halte ihn gedrückt, um ihn auf Mute zu setzen oder eine Mesh-Region zu wählen. Bei Meshtastic ist Mesh der primäre Kanal deines Funkgeräts, meist LongFast.</p>
         </details>
 <details class="faq-item">
-          <summary>Verhindert eine Mesh-Region, dass ich andere Nachrichten höre?</summary>
+          <summary>Verhindert eine Mesh-Region bei MeshCore, dass ich andere Nachrichten höre?</summary>
           <p>Nein. Eine Region begrenzt nur, wie weit die Nachrichten, die dein Funkgerät sendet, über Repeater laufen. Dein Funkgerät empfängt weiterhin jede Nachricht, die es erreicht. Wähle Kein Filter, wenn du das Gesendete nicht begrenzen willst.</p>
         </details>
 <details class="faq-item">
           <summary>Funktioniert es mit Meshtastic?</summary>
-          <p>Nein. Meshngr spricht mit LoRa-Funkgeräten mit MeshCore Companion (Bluetooth)-Firmware. Die offizielle MeshCore-Seite oder der Web-Flasher listen alle unterstützten Geräte.</p>
+          <p>Ja. Meshngr verbindet sich per Bluetooth mit Funkgeräten, auf denen MeshCore Companion oder Meshtastic läuft, und erkennt das Netz automatisch. Wenn du bereits Meshtastic nutzt, kannst du deine vorhandene Firmware behalten. MeshCore und Meshtastic sind getrennte Netze: Meshngr leitet keine Nachrichten zwischen ihnen weiter, daher müssen alle, mit denen du schreibst, dasselbe Netz verwenden.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Kann ich mehr als ein Funkgerät verwenden?</summary>
+          <p>Ja. Meshngr für iPhone hält bis zu 3 Bluetooth-Funkgeräte gleichzeitig verbunden, in jeder Kombination aus MeshCore und Meshtastic. Jedes Funkgerät hat seine eigenen Kontakte und Chats. Tippe oben auf der Übersicht auf dein Funkgerät, um sofort zu wechseln, und erhalte Mitteilungen von allen verbundenen Funkgeräten. Um ein viertes Funkgerät zu verwenden, trenne zuerst eines der anderen.</p>
         </details>
 <details class="faq-item">
           <summary>Was kostet es?</summary>
-          <p>Meshngr ist ein einmaliger Kauf im App Store (5,99 EUR oder der entsprechende Betrag in deiner Währung). Es gibt kein Abo, kein Konto und keine In-App-Käufe. Außerdem brauchst du ein LoRa-Funkgerät mit MeshCore Companion-Firmware, das du separat kaufst.</p>
+          <p>Meshngr ist ein einmaliger Kauf im App Store (5,99 EUR oder der entsprechende Betrag in deiner Währung). Es gibt kein Abo, kein Konto und keine In-App-Käufe. Außerdem brauchst du ein LoRa-Funkgerät mit MeshCore Companion- oder Meshtastic-Firmware, das du separat kaufst.</p>
         </details>
       </div>
     </div>
@@ -436,10 +476,12 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>MeshCore-Ressourcen</h4>
+        <h4>MeshCore- &amp; Meshtastic-Ressourcen</h4>
         <ul>
           <li><a href="https://meshcore.io/" target="_blank" rel="noopener">MeshCore-Projektseite (unterstützte Funkgeräte)</a></li>
           <li><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">MeshCore Web-Flasher (Companion)</a></li>
+          <li><a href="https://meshtastic.org/" target="_blank" rel="noopener">Meshtastic-Projektseite</a></li>
+          <li><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">Meshtastic Web-Flasher</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ & Doku</a></li>
         </ul>
@@ -454,7 +496,7 @@
     </div>
     <div class="footer-bottom">
       <span>© Meshngr</span>
-      <span>Meshngr ist eine unabhängige App und nicht mit dem MeshCore-Projekt verbunden. MeshCore ist Open Source und wird von seiner Community entwickelt.</span>
+      <span>Meshngr ist eine unabhängige App und steht in keiner Verbindung zu den Projekten MeshCore oder Meshtastic. Beide sind Open-Source-Projekte ihrer Communities.</span>
     </div>
   </div>
 </footer>

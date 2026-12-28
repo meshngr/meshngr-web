@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Meshngr – beskeder der når frem, når mobilnettet ikke gør</title>
-  <meta name="description" content="Private beskeder og offline-kort via LoRa-radioer med MeshCore Companion-firmware. Ingen konti, ingen servere, ingen mobilmaster." />
+  <meta name="description" content="Enkle, private beskeder og offlinekort via LoRa-radioer med MeshCore eller Meshtastic. Ingen konti, ingen servere, intet mobilnet." />
   <link rel="canonical" href="https://meshngr.com/dk/" />
   <link rel="alternate" hreflang="en" href="https://meshngr.com/" />
   <link rel="alternate" hreflang="da" href="https://meshngr.com/dk/" />
@@ -16,12 +16,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Meshngr" />
   <meta property="og:title" content="Meshngr – beskeder der når frem, når mobilnettet ikke gør" />
-  <meta property="og:description" content="Private beskeder og offline-kort via LoRa-radioer med MeshCore Companion-firmware. Ingen konti, ingen servere, ingen mobilmaster." />
+  <meta property="og:description" content="Enkle, private beskeder og offlinekort via LoRa-radioer med MeshCore eller Meshtastic. Ingen konti, ingen servere, intet mobilnet." />
   <meta property="og:url" content="https://meshngr.com/dk/" />
   <meta property="og:image" content="https://meshngr.com/assets/og-card.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Meshngr – beskeder der når frem, når mobilnettet ikke gør" />
-  <meta name="twitter:description" content="Private beskeder og offline-kort via LoRa-radioer med MeshCore Companion-firmware. Ingen konti, ingen servere, ingen mobilmaster." />
+  <meta name="twitter:description" content="Enkle, private beskeder og offlinekort via LoRa-radioer med MeshCore eller Meshtastic. Ingen konti, ingen servere, intet mobilnet." />
   <meta name="twitter:image" content="https://meshngr.com/assets/og-card.jpg" />
   <link rel="stylesheet" href="/assets/site.css?v=20261222r" />
 </head>
@@ -62,7 +62,7 @@
       <div>
         <span class="eyebrow">Beskeder uden net</span>
         <h1>Beskeder der når frem, når mobilnettet ikke gør</h1>
-        <p class="hero-sub">Skriv til venner, naboer og din gruppe via små LoRa-radioer – helt uden konti, servere eller mobilmaster.</p>
+        <p class="hero-sub">Skriv til venner, naboer og din gruppe via små LoRa-radioer – helt uden konti, servere eller mobilmaster. Virker med MeshCore- og Meshtastic-radioer.</p>
         <div class="cta-row hero-cta">
           <a class="btn-primary hero-btn" href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Hent i App Store</a>
           <a class="btn-secondary hero-btn" href="/demo/?lang=da">Prøv live-demoen</a>
@@ -219,7 +219,7 @@
         <div class="card">
           <span class="step-num">1</span>
           <h3>Klargør og par din radio</h3>
-          <p>Tænd din MeshCore Companion-radio, hold den tæt på telefonen, og følg de tre enkle trin i velkomstguiden.</p>
+          <p>Tænd din MeshCore- eller Meshtastic-radio, hold den tæt på telefonen, og par den i tre guidede trin.</p>
         </div>
 <div class="card">
           <span class="step-num">2</span>
@@ -346,31 +346,67 @@
     </div>
   </section>
 
+<!-- New in 1.0.3 -->
+<section class="reveal" id="new-in-1-0-3">
+  <div class="container">
+    <div class="section-head">
+      <h2>Nyt i Meshngr 1.0.3</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>MeshCore og Meshtastic</h3>
+        <p>Forbind en MeshCore- eller Meshtastic-radio via Bluetooth, og behold den firmware, den allerede har. Meshngr finder selv ud af, hvilket netværk det er. På Meshtastic kan du skrive på den offentlige kanal, sende private beskeder, oprette grupper og se radioer i nærheden på kortet.</p>
+      </div>
+      <div class="card">
+        <h3>Flere radioer på én gang</h3>
+        <p>Forbind op til 3 Bluetooth-radioer til din iPhone samtidig, i enhver blanding af MeshCore og Meshtastic. Skift med det samme mellem dem uden at afbryde de andre, og få notifikationer fra alle forbundne radioer.</p>
+      </div>
+      <div class="card">
+        <h3>Opdatér MeshCore via Bluetooth</h3>
+        <p>Opdatér understøttede MeshCore-radioer med nRF52-chip, fx Seeed T1000-E, direkte fra din iPhone via Bluetooth. Vælg en firmwareversion, geninstallér den, eller gå tilbage til en tidligere version.</p>
+      </div>
+      <div class="card">
+        <h3>Administrér hjælpere og postkasser på afstand</h3>
+        <p>Med administratoradgangskoden kan du tjekke og ændre indstillingerne på en MeshCore-hjælper via radio, blandt andet navn, placering og sendeeffekt. Du kan også se en MeshCore-postkasses firmware og genstarte hjælpere og postkasser på afstand.</p>
+      </div>
+      <div class="card">
+        <h3>Placering og signalstyrke</h3>
+        <p>Angiv placeringen af din MeshCore- eller Meshtastic-radio ved at vælge et punkt på kortet. Se, hvordan signalstyrken fra hjælpere i nærheden har ændret sig de sidste to timer.</p>
+      </div>
+      <div class="card">
+        <h3>Fjern grupper og postkasser</h3>
+        <p>Slet grupper, du ikke længere bruger, på både MeshCore og Meshtastic, og fjern MeshCore-postkasser fra din radio. Deres beskeder slettes fra din enhed, og du kan tilslutte dig en fjernet postkasse igen senere.</p>
+      </div>
+    </div>
+  </div>
+</section>
   <!-- 6. What you need + official MeshCore resources -->
   <section class="reveal" id="what-you-need">
     <div class="container">
       <div class="section-head">
         <h2>Det skal du bruge</h2>
-        <p class="section-lead">En iPhone og en LoRa-radio, der kører MeshCore Companion (Bluetooth)-firmware. Meshngr beholder radioens egne indstillinger. En radio uden indstillinger får den forudindstilling, der passer til, hvor du er, fx EU/UK 869,618 MHz i Europa.</p>
+        <p class="section-lead">En iPhone og en LoRa-radio med Bluetooth, der kører MeshCore Companion eller Meshtastic. Meshngr beholder radioens eksisterende indstillinger og hjælper dig med at sætte en radio op, der endnu ikke er konfigureret. Én radio er nok til at komme i gang. Du kan tilføje flere senere.</p>
       </div>
       <div class="grid-2">
         <div class="card">
           <h3>LoRa-radio + iPhone</h3>
-          <p>Brug en kompakt LoRa-radio med MeshCore Companion (Bluetooth)-firmware. Den ligger i lommen eller tasken og holder strøm i dagevis – uden SIM-kort, abonnement eller konto.</p>
+          <p>Brug en kompakt LoRa-radio med MeshCore Companion (Bluetooth)- eller Meshtastic-firmware. Den ligger i lommen eller tasken og holder strøm i dagevis – uden SIM-kort, abonnement eller konto.</p>
           <p style="margin-top:12px;">
-            <a href="/dk/kom-i-gang/">Læs vores trin-for-trin-guide til opsætning og flashing →</a>
+            <a href="/dk/kom-i-gang/">Læs vores trin-for-trin-guide til opsætning →</a>
           </p>
         </div>
         <div class="card">
-          <h3>Officielle MeshCore-ressourcer</h3>
+          <h3>Officielle MeshCore- og Meshtastic-ressourcer</h3>
           <ul class="resource-list">
             <li><strong><a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a></strong> — Det officielle MeshCore-projekt og listen over understøttede LoRa-radioer.</li>
             <li><strong><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">flasher.meshcore.io</a></strong> — Officiel web-flasher i browseren. Vælg <em>Companion</em> (Bluetooth)-firmware til din radio.</li>
             <li><strong><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></strong> &amp; <a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">FAQ</a> — Kildekode, udgivelser og ofte stillede spørgsmål.</li>
+            <li><strong><a href="https://meshtastic.org/" target="_blank" rel="noopener">meshtastic.org</a></strong> — Det officielle Meshtastic-projekt og listen over understøttede radioer.</li>
+            <li><strong><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">flasher.meshtastic.org</a></strong> — Officiel Meshtastic web-flasher til installation af Meshtastic-firmware fra en computer.</li>
           </ul>
         </div>
       </div>
-      <p class="disclaimer-note">Meshngr er en uafhængig app og er ikke tilknyttet MeshCore-projektet. MeshCore er open source udviklet af dets fællesskab.</p>
+      <p class="disclaimer-note">Meshngr er en uafhængig app og er ikke tilknyttet MeshCore- eller Meshtastic-projekterne. Begge er open source-projekter, som deres fællesskaber udvikler.</p>
     </div>
   </section>
 
@@ -396,19 +432,23 @@
         </details>
 <details class="faq-item">
           <summary>Hvad er Mesh?</summary>
-          <p>Mesh er den offentlige kanal, som alle med de samme radioindstillinger kan høre. Den ligger øverst på Hjem i sin egen sektion. Hold fingeren på den for at sætte den på Mute eller vælge en Mesh-region.</p>
+          <p>Mesh er den offentlige kanal, som alle med de samme radioindstillinger kan høre. Den ligger øverst på Hjem i sin egen sektion. Hold fingeren på den for at sætte den på Mute eller vælge en Mesh-region. På Meshtastic er Mesh radioens primære kanal, som regel LongFast.</p>
         </details>
 <details class="faq-item">
-          <summary>Forhindrer en Mesh-region mig i at høre andre beskeder?</summary>
+          <summary>Forhindrer en Mesh-region i MeshCore mig i at høre andre beskeder?</summary>
           <p>Nej. En region begrænser kun, hvor langt de beskeder, din radio sender, når gennem repeatere. Din radio opfanger stadig alle beskeder, der når frem til den. Vælg Intet filter, hvis du ikke vil begrænse det, du sender.</p>
         </details>
 <details class="faq-item">
           <summary>Virker det sammen med Meshtastic?</summary>
-          <p>Nej. Meshngr taler med LoRa-radioer, der kører MeshCore Companion (Bluetooth)-firmware. Se den officielle MeshCore-side eller web-flasher for listen over understøttede radioer.</p>
+          <p>Ja. Meshngr forbinder via Bluetooth med radioer, der kører enten MeshCore Companion eller Meshtastic, og finder selv ud af, hvilket netværk det er. Hvis du allerede bruger Meshtastic, kan du beholde din nuværende firmware. MeshCore og Meshtastic er adskilte netværk: Meshngr sender ikke beskeder videre mellem dem, så alle, du skriver med, skal bruge det samme.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Kan jeg bruge mere end én radio?</summary>
+          <p>Ja. Meshngr til iPhone holder op til 3 Bluetooth-radioer forbundet samtidig, i enhver blanding af MeshCore og Meshtastic. Hver radio har sine egne kontakter og samtaler. Tryk på din radio øverst på forsiden for at skifte med det samme, og få notifikationer fra alle forbundne radioer. Hvis du vil bruge en fjerde radio, skal du først afbryde en af de andre.</p>
         </details>
 <details class="faq-item">
           <summary>Hvad koster appen?</summary>
-          <p>Meshngr er et engangskøb i App Store (5,99 EUR eller tilsvarende i din valuta). Der er intet abonnement, ingen konto og ingen køb i appen. Du skal også bruge en LoRa-radio med MeshCore Companion-firmware, som du køber separat.</p>
+          <p>Meshngr er et engangskøb i App Store (5,99 EUR eller tilsvarende i din valuta). Der er intet abonnement, ingen konto og ingen køb i appen. Du skal også bruge en LoRa-radio med MeshCore Companion- eller Meshtastic-firmware, som du køber separat.</p>
         </details>
       </div>
     </div>
@@ -436,10 +476,12 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>MeshCore-ressourcer</h4>
+        <h4>MeshCore- og Meshtastic-ressourcer</h4>
         <ul>
           <li><a href="https://meshcore.io/" target="_blank" rel="noopener">MeshCore-projektsiden (understøttede radioer)</a></li>
           <li><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">MeshCore web-flasher (Companion)</a></li>
+          <li><a href="https://meshtastic.org/" target="_blank" rel="noopener">Meshtastic-projektsiden</a></li>
+          <li><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">Meshtastic web-flasher</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ og dokumentation</a></li>
         </ul>
@@ -454,7 +496,7 @@
     </div>
     <div class="footer-bottom">
       <span>© Meshngr</span>
-      <span>Meshngr er en uafhængig app og er ikke tilknyttet MeshCore-projektet. MeshCore er open source udviklet af dets fællesskab.</span>
+      <span>Meshngr er en uafhængig app og er ikke tilknyttet MeshCore- eller Meshtastic-projekterne. Begge er open source-projekter, som deres fællesskaber udvikler.</span>
     </div>
   </div>
 </footer>

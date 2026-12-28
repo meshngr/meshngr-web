@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Meshngr – Support & help</title>
-  <meta name="description" content="Get help with Meshngr, email support@meshngr.com, or read the Getting started guide." />
+  <meta name="description" content="Get help with Meshngr for MeshCore and Meshtastic radios, email support@meshngr.com, or read the Getting started guide." />
   <link rel="canonical" href="https://meshngr.com/support/" />
   <link rel="alternate" hreflang="en" href="https://meshngr.com/support/" />
   <link rel="alternate" hreflang="da" href="https://meshngr.com/dk/support/" />
@@ -16,12 +16,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Meshngr" />
   <meta property="og:title" content="Meshngr – Support & help" />
-  <meta property="og:description" content="Get help with Meshngr, email support@meshngr.com, or read the Getting started guide." />
+  <meta property="og:description" content="Get help with Meshngr for MeshCore and Meshtastic radios, email support@meshngr.com, or read the Getting started guide." />
   <meta property="og:url" content="https://meshngr.com/support/" />
   <meta property="og:image" content="https://meshngr.com/assets/og-card.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Meshngr – Support & help" />
-  <meta name="twitter:description" content="Get help with Meshngr, email support@meshngr.com, or read the Getting started guide." />
+  <meta name="twitter:description" content="Get help with Meshngr for MeshCore and Meshtastic radios, email support@meshngr.com, or read the Getting started guide." />
   <meta name="twitter:image" content="https://meshngr.com/assets/og-card.jpg" />
   <link rel="stylesheet" href="/assets/site.css?v=20261222r2" />
 </head>
@@ -63,12 +63,28 @@
     <h3>Contact us</h3>
     <p>Email <a href="mailto:support@meshngr.com">support@meshngr.com</a>.</p>
   </div>
+  <h2>Common questions</h2>
+  <div class="faq-list" style="margin:16px 0 32px;">
+    <details class="faq-item">
+      <summary>Can't reach someone?</summary>
+      <p>Check that you are both on MeshCore or both on Meshtastic, with matching radio settings. Meshngr does not forward messages between the two networks. Include your radio model and network when emailing <a href="mailto:support@meshngr.com">support@meshngr.com</a>.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Can't connect another radio?</summary>
+      <p>Your iPhone can keep up to 3 Bluetooth radios connected at once. Disconnect one under Radios, then connect the other. If you can't find a conversation, check which radio is selected at the top of Home.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How do I update my radio's firmware?</summary>
+      <p>Supported MeshCore radios with nRF52 chips, such as the Seeed T1000-E, can be updated from your iPhone over Bluetooth. <a href="/getting-started/#firmware">Read how to update</a>.</p>
+    </details>
+  </div>
 
   <h2>Open bugs & feature requests</h2>
   <div class="support-board" data-support-board aria-live="polite"></div>
 
   <section id="roadmap" aria-labelledby="roadmap-heading">
     <h2 id="roadmap-heading">Roadmap</h2>
+    <p>Meshngr 1.0.3 is now available for iPhone with Meshtastic support and up to 3 radios connected at once.</p>
     <p>What we are working on next. This list updates automatically from our development backlog. Got an idea? Email <a href="mailto:support@meshngr.com">support@meshngr.com</a>.</p>
     <div class="support-board roadmap-board" data-roadmap-board aria-live="polite"></div>
   </section>
@@ -78,6 +94,8 @@
     <li><a href="/getting-started/">Getting started guide & troubleshooting</a></li>
     <li><a href="https://meshcore.io/" target="_blank" rel="noopener">MeshCore project site (supported radios)</a></li>
     <li><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">Official MeshCore web flasher (choose Companion)</a></li>
+    <li><a href="https://meshtastic.org/" target="_blank" rel="noopener">Meshtastic project site</a></li>
+    <li><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">Meshtastic web flasher</a></li>
     <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ</a></li>
   </ul>
 </main>
@@ -103,10 +121,12 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>MeshCore resources</h4>
+        <h4>MeshCore &amp; Meshtastic resources</h4>
         <ul>
           <li><a href="https://meshcore.io/" target="_blank" rel="noopener">MeshCore project site (supported radios)</a></li>
           <li><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">MeshCore web flasher (Companion)</a></li>
+          <li><a href="https://meshtastic.org/" target="_blank" rel="noopener">Meshtastic project site</a></li>
+          <li><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">Meshtastic web flasher</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ & docs</a></li>
         </ul>
@@ -121,7 +141,7 @@
     </div>
     <div class="footer-bottom">
       <span>© Meshngr</span>
-      <span>Meshngr is an independent app and isn't affiliated with the MeshCore project. MeshCore is open source by its community.</span>
+      <span>Meshngr is an independent app and isn't affiliated with the MeshCore or Meshtastic projects. Both are open source projects built by their communities.</span>
     </div>
   </div>
 </footer>

@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Getting started with Meshngr</title>
-  <meta name="description" content="Step-by-step guide to Meshngr: MeshCore Companion flashing, Bluetooth pairing, contacts, groups, helpers, and offline maps." />
+  <meta name="description" content="Step-by-step guide to Meshngr: start with Meshtastic or MeshCore, pair over Bluetooth, add contacts and groups, and use helpers and offline maps." />
   <link rel="canonical" href="https://meshngr.com/getting-started/" />
   <link rel="alternate" hreflang="en" href="https://meshngr.com/getting-started/" />
   <link rel="alternate" hreflang="da" href="https://meshngr.com/dk/kom-i-gang/" />
@@ -16,12 +16,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Meshngr" />
   <meta property="og:title" content="Getting started with Meshngr" />
-  <meta property="og:description" content="Step-by-step guide to Meshngr: MeshCore Companion flashing, Bluetooth pairing, contacts, groups, helpers, and offline maps." />
+  <meta property="og:description" content="Step-by-step guide to Meshngr: start with Meshtastic or MeshCore, pair over Bluetooth, add contacts and groups, and use helpers and offline maps." />
   <meta property="og:url" content="https://meshngr.com/getting-started/" />
   <meta property="og:image" content="https://meshngr.com/assets/og-card.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Getting started with Meshngr" />
-  <meta name="twitter:description" content="Step-by-step guide to Meshngr: MeshCore Companion flashing, Bluetooth pairing, contacts, groups, helpers, and offline maps." />
+  <meta name="twitter:description" content="Step-by-step guide to Meshngr: start with Meshtastic or MeshCore, pair over Bluetooth, add contacts and groups, and use helpers and offline maps." />
   <meta name="twitter:image" content="https://meshngr.com/assets/og-card.jpg" />
   <link rel="stylesheet" href="/assets/site.css?v=20261222r" />
 </head>
@@ -62,11 +62,21 @@
     <p class="section-lead">From onboarding your radio and finding contacts to groups, helpers, and offline maps.</p>
   </div>
 
+  <section id="meshtastic" class="card" style="margin-bottom:32px;">
+    <h2>Quick start with Meshtastic</h2>
+    <ol style="margin:16px 0;padding-left:22px;color:#C5D0E3;line-height:1.7;">
+      <li><strong>Keep your firmware.</strong> Leave your Meshtastic radio as it is. You don't need to flash it.</li>
+      <li><strong>Pair and choose your region.</strong> Switch on the radio and connect to it in Meshngr over Bluetooth. Meshngr detects Meshtastic automatically. If the radio has no region yet, choose one when asked, for example <strong>EU_868</strong> (Europe 868 MHz) in Denmark and the rest of Europe.</li>
+      <li><strong>Join or share a group.</strong> To join a group, tap <em>+</em> on Home and paste the Meshtastic channel link someone sent you. To share yours, open <em>Settings → Radio</em> and tap <em>Copy group link</em>. You can also write on the public channel or add people from <em>Discovered nearby</em>.</li>
+    </ol>
+    <p>More about Meshtastic and supported radios: <a href="https://meshtastic.org/" target="_blank" rel="noopener">meshtastic.org</a>. If you need to install Meshtastic on a new radio, use <a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">flasher.meshtastic.org</a>.</p>
+  </section>
   <div class="guide-step">
     <div>
       <span class="step-num">1</span>
-      <h3>Prepare and flash your radio (MeshCore Companion)</h3>
-      <p style="margin:0;color:#C5D0E3;">You need a LoRa radio running MeshCore <strong>Companion (Bluetooth)</strong> firmware. Browse supported radios at <a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a>, plug your radio into a computer over USB, open <a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">flasher.meshcore.io</a>, and choose the <em>Companion</em> firmware for your device. More details live on <a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a> (<a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">FAQ</a>). Charge the radio fully before heading out.</p>
+      <h3>Prepare your radio</h3>
+      <p style="margin:0 0 12px;color:#C5D0E3;">Already using Meshtastic? Keep your current firmware and go straight to pairing. For MeshCore, use Companion (Bluetooth) firmware. Everyone in your group needs to use the same network and the same radio settings.</p>
+      <p style="margin:0;color:#C5D0E3;">You can also use a LoRa radio running MeshCore <strong>Companion (Bluetooth)</strong> firmware. Browse supported radios at <a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a>, plug your radio into a computer over USB, open <a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">flasher.meshcore.io</a>, and choose the <em>Companion</em> firmware for your device. More details live on <a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a> (<a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">FAQ</a>). Charge the radio fully before heading out.</p>
       <div class="hardware-picks" style="margin-top:16px;padding:16px 18px;border:1px solid rgba(255,122,26,0.35);border-radius:12px;background:rgba(255,122,26,0.06);">
         <p style="margin:0 0 8px;color:#FFFFFF;font-weight:600;">Need a radio? These come pre-flashed with MeshCore:</p>
         <ul style="margin:0 0 10px;padding-left:20px;color:#C5D0E3;line-height:1.6;">
@@ -85,7 +95,9 @@
     <div>
       <span class="step-num">2</span>
       <h3>Onboard your radio (welcome wizard & pairing)</h3>
-      <p style="margin:0;color:#C5D0E3;"><a href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Install Meshngr</a> on your iPhone (or tap <em>Try without a radio (test radio)</em> to explore first). Switch your radio on, hold it next to your phone, allow Bluetooth, select it under <em>Radios nearby</em>, and tap <em>Connect</em>. Pick your display name — Meshngr keeps your radio's own settings. A radio with none yet gets the preset for where you are (EU/UK 869.618 MHz in Europe). The first time a new radio connects, a Radio settings screen lets you check the radio name, frequency preset, Mesh region and location sharing. Tap Save or Skip — you can change all of this later in Settings.</p>
+      <p style="margin:0;color:#C5D0E3;"><a href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Install Meshngr</a> on your iPhone (or tap <em>Try without a radio (test radio)</em> to explore first). Switch your radio on, hold it next to your phone, allow Bluetooth, select it under <em>Radios nearby</em>, and tap <em>Connect</em>. Pick your display name — Meshngr keeps your radio's own settings. A MeshCore radio with none yet gets the preset for where you are (EU/UK 869.618 MHz in Europe). The first time a new radio connects, a Radio settings screen lets you check the radio name, frequency preset, Mesh region and location sharing. Tap Save or Skip — you can change all of this later in Settings.</p>
+      <p style="margin:12px 0 0;color:#C5D0E3;">Meshngr detects MeshCore and Meshtastic automatically. If your Meshtastic radio has no region yet, Meshngr asks you to choose one, such as EU_868 in Europe.</p>
+      <p style="margin:12px 0 0;color:#C5D0E3;"><strong>Using several radios?</strong> Add another radio under Radios. Your iPhone can stay connected to up to 3 Bluetooth radios at once. Meshngr remembers your radios and reconnects automatically to those with Auto-connect turned on.</p>
     </div>
     <div class="phone-frame" data-bumper="yellow"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/04-wizard-pairing.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Onboard your radio (welcome wizard & pairing)" /></div></div>
   </div>
@@ -93,7 +105,7 @@
     <div>
       <span class="step-num">3</span>
       <h3>Find and approve contacts</h3>
-      <p style="margin:0;color:#C5D0E3;">Nearby radios appear under <em>Discovered nearby</em> on the home screen. Approve the people you know, or scan each other’s QR code to add contacts directly.</p>
+      <p style="margin:0;color:#C5D0E3;">Nearby radios appear under <em>Discovered nearby</em> on the home screen. Approve the people you know, or, on MeshCore, scan each other’s QR code to add contacts directly. On Meshtastic, you can also add a contact by entering a radio ID or contact link.</p>
     </div>
     <div class="phone-frame" data-bumper="green"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/01-home.jpg?v=20261216a" width="440" height="956" loading="lazy" alt="Find and approve contacts" /></div></div>
   </div>
@@ -102,6 +114,7 @@
       <span class="step-num">4</span>
       <h3>Create and share groups</h3>
       <p style="margin:0;color:#C5D0E3;">Tap <em>+</em> on the home screen to create or join a shared group for friends or neighbours. Send your first message and follow status under the bubble: <em>Sending…</em> → <em>Sent</em> → <em>Caught by helper</em> → <em>Delivered</em>.</p>
+      <p style="margin:12px 0 0;color:#C5D0E3;">On Meshtastic, tap <em>Copy group link</em> under <em>Settings → Radio</em> to share a group. To join, paste a Meshtastic channel link when adding a group.</p>
     </div>
     <div class="phone-frame" data-bumper="red"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/02-group-chat.jpg?v=20261216a" width="440" height="956" loading="lazy" alt="Create and share groups" /></div></div>
   </div>
@@ -109,11 +122,16 @@
     <div>
       <span class="step-num">5</span>
       <h3>Connect through helpers & offline map</h3>
-      <p style="margin:0;color:#C5D0E3;">Open the map from the top-right icon. Meshngr automatically downloads your local area with street names and offline search, shows approved contacts and local helper repeaters on the map, and lets you trace how a message travelled.</p>
+      <p style="margin:0;color:#C5D0E3;">Open the map from the top-right icon. Meshngr automatically downloads your local area with street names and offline search, shows approved contacts and local helper repeaters on the map, and lets you trace how a message travelled. To set your own radio's location, open Settings and pick a point on the map.</p>
     </div>
     <div class="phone-frame" data-bumper="orange"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/03-offline-map.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Connect through helpers & offline map" /></div></div>
   </div>
 
+  <section id="firmware" style="padding-top:36px;">
+    <h2>Update your MeshCore radio</h2>
+    <p style="margin-top:16px;color:#C5D0E3;">You can update supported MeshCore radios with nRF52 chips, such as the Seeed T1000-E, directly from your iPhone over Bluetooth. Connect the radio, open <em>Settings → Radio</em> and tap <em>Check for radio update</em>. Keep the radio close to your phone until the update finishes. If an update is interrupted, you can recover the radio over Bluetooth.</p>
+    <p style="color:#C5D0E3;">On iPhone, Meshngr can check for newer Meshtastic firmware, but installing Meshtastic firmware and updating MeshCore on ESP32 radios is not available on iPhone.</p>
+  </section>
   <section style="padding-top:36px;">
     <h2>Tips for the best range</h2>
     <div class="grid-2" style="margin-top:16px;">
@@ -133,18 +151,18 @@
     <div class="faq-list" style="margin-top:16px;">
       <details class="faq-item">
         <summary>Radio not found during pairing</summary>
-        <p>Check that the radio is switched on, charged, and running MeshCore Companion (Bluetooth) firmware. Make sure Bluetooth is enabled on your phone and allowed for Meshngr in iOS Settings.</p>
+        <p>Check that the radio is switched on, charged, and running MeshCore Companion (Bluetooth) or Meshtastic firmware. Make sure Bluetooth is enabled on your phone and allowed for Meshngr in iOS Settings.</p>
       </details>
       <details class="faq-item">
         <summary>Messages are not delivered</summary>
-        <p>Move the radio closer to a window or higher up, and verify both radios use the same preset (EU/UK Narrow 869.618 MHz). Tap "Tell everyone I’m here" in Settings if you have just moved to a new area.</p>
+        <p>Move the radio closer to a window or higher up. Make sure both radios use the same network and the same radio settings. Meshtastic radios commonly use LongFast and, in Europe, the EU_868 region; MeshCore radios in Europe commonly use EU/UK Narrow 869.618 MHz. MeshCore and Meshtastic cannot message each other. Tap "Tell everyone I’m here" in Settings if you have just moved to a new area.</p>
       </details>
       <details class="faq-item">
         <summary>Battery draining faster than expected</summary>
         <p>Continuous GPS tracking uses extra battery on the radio. Let Meshngr update location from your phone while the app is open (the default) so your radio lasts for days.</p>
       </details>
     </div>
-    <p class="disclaimer-note">Meshngr is an independent app and isn't affiliated with the MeshCore project. MeshCore is open source by its community.</p>
+    <p class="disclaimer-note">Meshngr is an independent app and isn't affiliated with the MeshCore or Meshtastic projects. Both are open source projects built by their communities.</p>
   </section>
 </main>
 
@@ -169,10 +187,12 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>MeshCore resources</h4>
+        <h4>MeshCore &amp; Meshtastic resources</h4>
         <ul>
           <li><a href="https://meshcore.io/" target="_blank" rel="noopener">MeshCore project site (supported radios)</a></li>
           <li><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">MeshCore web flasher (Companion)</a></li>
+          <li><a href="https://meshtastic.org/" target="_blank" rel="noopener">Meshtastic project site</a></li>
+          <li><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">Meshtastic web flasher</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ & docs</a></li>
         </ul>
@@ -187,7 +207,7 @@
     </div>
     <div class="footer-bottom">
       <span>© Meshngr</span>
-      <span>Meshngr is an independent app and isn't affiliated with the MeshCore project. MeshCore is open source by its community.</span>
+      <span>Meshngr is an independent app and isn't affiliated with the MeshCore or Meshtastic projects. Both are open source projects built by their communities.</span>
     </div>
   </div>
 </footer>

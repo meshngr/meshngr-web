@@ -60,19 +60,24 @@
   <p><strong>Kort fortalt: Meshngr indsamler, gemmer eller sælger ingen personoplysninger.</strong></p>
 
   <h2>Ingen konti, ingen servere, ingen sporing</h2>
-  <p>Meshngr har ingen central server, ingen brugerkonti, ingen reklamer og ingen analyse- eller sporingsværktøjer. Beskeder, kontakter og grupper ligger udelukkende lokalt på din egen telefon og din tilsluttede MeshCore-radio.</p>
+  <p>Meshngr har ingen central server, ingen brugerkonti, ingen reklamer og ingen analyse- eller sporingsværktøjer. Beskeder, kontakter og grupper ligger udelukkende lokalt på din egen telefon og dine parrede MeshCore- eller Meshtastic-radioer.</p>
 
   <h2>Tilladelser på din enhed</h2>
   <ul>
-    <li><strong>Bluetooth:</strong> Bruges udelukkende til at tale med din egen MeshCore LoRa-radio.</li>
+    <li><strong>Bluetooth:</strong> Bruges udelukkende til at tale med dine egne MeshCore- eller Meshtastic LoRa-radioer.</li>
     <li><strong>Placering (valgfrit):</strong> Bruges kun mens appen er åben til at opdatere din radios placering på kortet, hvis du vælger det.</li>
     <li><strong>Kamera (valgfrit):</strong> Bruges udelukkende til at scanne QR-koder for kontakter og grupper.</li>
   </ul>
 
   <h2>Offline-kort</h2>
-  <p>Når du henter et offline-kortområde, henter appen åbne kortfliser (OpenStreetMap / Protomaps) direkte til din enhed uden login eller brugeridentifikation.</p>
+  <p>Når du henter et offline-kortområde, henter appen åbne kortfliser (OpenStreetMap / Protomaps) fra GitHub direkte til din enhed uden login eller brugeridentifikation.</p>
 
   <h2>Dataansvarlig og kontakt</h2>
+  <h2>Flere radioer</h2>
+  <p>Beskeder og kontakter gemmes separat på din enhed for hver radio, uanset om den kører MeshCore eller Meshtastic. Når du glemmer en radio, kan du beholde dens samtaler eller slette dens historik.</p>
+
+  <h2>Firmwareopdateringer</h2>
+  <p>Meshngr opretter kun forbindelse til GitHub for radiofirmware, når du søger efter eller henter firmware, for at få officielle firmwareoplysninger og -filer. Der bruges ingen konto eller login, og dine beskeder og kontakter sendes ikke.</p>
   <p>Dataansvarlig / udvikler: Michael Bruun Østergaard — <a href="mailto:michael@meshngr.com">michael@meshngr.com</a>. Generel hjælp: <a href="mailto:support@meshngr.com">support@meshngr.com</a>.</p>
 </main>
 
@@ -97,10 +102,12 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>MeshCore-ressourcer</h4>
+        <h4>MeshCore- og Meshtastic-ressourcer</h4>
         <ul>
           <li><a href="https://meshcore.io/" target="_blank" rel="noopener">MeshCore-projektsiden (understøttede radioer)</a></li>
           <li><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">MeshCore web-flasher (Companion)</a></li>
+          <li><a href="https://meshtastic.org/" target="_blank" rel="noopener">Meshtastic-projektsiden</a></li>
+          <li><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">Meshtastic web-flasher</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ og dokumentation</a></li>
         </ul>
@@ -115,7 +122,7 @@
     </div>
     <div class="footer-bottom">
       <span>© Meshngr</span>
-      <span>Meshngr er en uafhængig app og er ikke tilknyttet MeshCore-projektet. MeshCore er open source udviklet af dets fællesskab.</span>
+      <span>Meshngr er en uafhængig app og er ikke tilknyttet MeshCore- eller Meshtastic-projekterne. Begge er open source-projekter, som deres fællesskaber udvikler.</span>
     </div>
   </div>
 </footer>

@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Meshngr – messages that get through when the mobile network doesn't</title>
-  <meta name="description" content="Private messaging and offline maps over LoRa radios running MeshCore Companion firmware. No accounts, no servers, no cell towers." />
+  <meta name="description" content="Simple private messaging and offline maps over LoRa radios running MeshCore or Meshtastic. No accounts, no servers, no cell towers." />
   <link rel="canonical" href="https://meshngr.com/" />
   <link rel="alternate" hreflang="en" href="https://meshngr.com/" />
   <link rel="alternate" hreflang="da" href="https://meshngr.com/dk/" />
@@ -16,12 +16,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Meshngr" />
   <meta property="og:title" content="Meshngr – messages that get through when the mobile network doesn't" />
-  <meta property="og:description" content="Private messaging and offline maps over LoRa radios running MeshCore Companion firmware. No accounts, no servers, no cell towers." />
+  <meta property="og:description" content="Simple private messaging and offline maps over LoRa radios running MeshCore or Meshtastic. No accounts, no servers, no cell towers." />
   <meta property="og:url" content="https://meshngr.com/" />
   <meta property="og:image" content="https://meshngr.com/assets/og-card.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Meshngr – messages that get through when the mobile network doesn't" />
-  <meta name="twitter:description" content="Private messaging and offline maps over LoRa radios running MeshCore Companion firmware. No accounts, no servers, no cell towers." />
+  <meta name="twitter:description" content="Simple private messaging and offline maps over LoRa radios running MeshCore or Meshtastic. No accounts, no servers, no cell towers." />
   <meta name="twitter:image" content="https://meshngr.com/assets/og-card.jpg" />
   <link rel="stylesheet" href="/assets/site.css?v=20261222r" />
 </head>
@@ -62,7 +62,7 @@
       <div>
         <span class="eyebrow">Off-grid mesh messaging</span>
         <h1>Messages that get through when the mobile network doesn't</h1>
-        <p class="hero-sub">Message friends, neighbours and your group over small LoRa radios — no accounts, no servers, no cell towers.</p>
+        <p class="hero-sub">Message friends, neighbours and your group over small LoRa radios — no accounts, no servers, no cell towers. Works with MeshCore and Meshtastic radios.</p>
         <div class="cta-row hero-cta">
           <a class="btn-primary hero-btn" href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
           <a class="btn-secondary hero-btn" href="/demo/">Try the live demo</a>
@@ -219,7 +219,7 @@
         <div class="card">
           <span class="step-num">1</span>
           <h3>Onboard your radio</h3>
-          <p>Switch on your MeshCore Companion radio, hold it close to your phone, and pair it in three guided steps.</p>
+          <p>Switch on your MeshCore or Meshtastic radio, hold it close to your phone, and pair it in three guided steps.</p>
         </div>
 <div class="card">
           <span class="step-num">2</span>
@@ -346,31 +346,67 @@
     </div>
   </section>
 
+<!-- New in 1.0.3 -->
+<section class="reveal" id="new-in-1-0-3">
+  <div class="container">
+    <div class="section-head">
+      <h2>New in Meshngr 1.0.3</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>MeshCore and Meshtastic</h3>
+        <p>Connect a MeshCore or Meshtastic radio over Bluetooth and keep the firmware it already has. Meshngr detects the network automatically. On Meshtastic, you can chat on the public channel, send private messages, create groups and see nearby radios on the map.</p>
+      </div>
+      <div class="card">
+        <h3>Several radios at once</h3>
+        <p>Connect up to 3 Bluetooth radios to your iPhone at the same time, in any mix of MeshCore and Meshtastic. Switch instantly between them without disconnecting the others, and get notifications from all connected radios.</p>
+      </div>
+      <div class="card">
+        <h3>Update MeshCore over Bluetooth</h3>
+        <p>Update supported MeshCore radios with nRF52 chips, such as the Seeed T1000-E, directly from your iPhone over Bluetooth. Choose a firmware version, reinstall one or go back to an earlier version.</p>
+      </div>
+      <div class="card">
+        <h3>Manage helpers and mailboxes remotely</h3>
+        <p>With the admin password, check and change a MeshCore helper's settings over radio, including its name, location and transmit power. You can also check a MeshCore mailbox's firmware and restart helpers and mailboxes remotely.</p>
+      </div>
+      <div class="card">
+        <h3>Location and signal strength</h3>
+        <p>Set your MeshCore or Meshtastic radio's location by picking a point on the map. See how the signal strength from nearby helpers has changed over the last two hours.</p>
+      </div>
+      <div class="card">
+        <h3>Remove groups and mailboxes</h3>
+        <p>Delete groups you no longer use on MeshCore and Meshtastic, and remove MeshCore mailboxes from your radio. Their messages are cleared from your device, and you can join a removed mailbox again later.</p>
+      </div>
+    </div>
+  </div>
+</section>
   <!-- 6. What you need + official MeshCore resources -->
   <section class="reveal" id="what-you-need">
     <div class="container">
       <div class="section-head">
         <h2>What you need</h2>
-        <p class="section-lead">An iPhone and a LoRa radio running MeshCore Companion (Bluetooth) firmware. Meshngr keeps the radio's own settings. A radio with none yet gets the preset for where you are, such as EU/UK 869.618 MHz in Europe.</p>
+        <p class="section-lead">An iPhone and a Bluetooth LoRa radio running MeshCore Companion or Meshtastic. Meshngr keeps your radio's existing settings and helps you set up a radio that hasn't been configured yet. One radio is enough to get started. You can add more later.</p>
       </div>
       <div class="grid-2">
         <div class="card">
           <h3>LoRa radio + iPhone</h3>
-          <p>Use any supported LoRa radio running MeshCore Companion (Bluetooth) firmware. It slips into a pocket or backpack and runs for days on a charge — no SIM card, subscription, or account required.</p>
+          <p>Use any supported LoRa radio running MeshCore Companion (Bluetooth) or Meshtastic firmware. It slips into a pocket or backpack and runs for days on a charge — no SIM card, subscription, or account required.</p>
           <p style="margin-top:12px;">
-            <a href="/getting-started/">Read our step-by-step setup and flashing guide →</a>
+            <a href="/getting-started/">Read our step-by-step setup guide →</a>
           </p>
         </div>
         <div class="card">
-          <h3>Official MeshCore resources</h3>
+          <h3>Official MeshCore and Meshtastic resources</h3>
           <ul class="resource-list">
             <li><strong><a href="https://meshcore.io/" target="_blank" rel="noopener">meshcore.io</a></strong> — The official MeshCore project site and list of supported LoRa radios.</li>
             <li><strong><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">flasher.meshcore.io</a></strong> — Official browser web flasher. Choose the <em>Companion</em> (Bluetooth) firmware for your device.</li>
             <li><strong><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></strong> &amp; <a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">FAQ</a> — Source code, releases, and community FAQ.</li>
+            <li><strong><a href="https://meshtastic.org/" target="_blank" rel="noopener">meshtastic.org</a></strong> — The official Meshtastic project site and list of supported radios.</li>
+            <li><strong><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">flasher.meshtastic.org</a></strong> — Official Meshtastic web flasher for installing Meshtastic firmware from a computer.</li>
           </ul>
         </div>
       </div>
-      <p class="disclaimer-note">Meshngr is an independent app and isn't affiliated with the MeshCore project. MeshCore is open source by its community.</p>
+      <p class="disclaimer-note">Meshngr is an independent app and isn't affiliated with the MeshCore or Meshtastic projects. Both are open source projects built by their communities.</p>
     </div>
   </section>
 
@@ -396,19 +432,23 @@
         </details>
 <details class="faq-item">
           <summary>What is Mesh?</summary>
-          <p>Mesh is the public channel that everyone on the same radio settings hears. It is at the top of Home, in its own section. Long-press it to mute it or to choose a Mesh region.</p>
+          <p>Mesh is the public channel that everyone on the same radio settings hears. It is at the top of Home, in its own section. Long-press it to mute it or to choose a Mesh region. On Meshtastic, Mesh is your radio's primary channel, usually LongFast.</p>
         </details>
 <details class="faq-item">
-          <summary>Does a Mesh region stop me from hearing other messages?</summary>
+          <summary>Does a Mesh region in MeshCore stop me from hearing other messages?</summary>
           <p>No. A region only limits how far the messages your radio sends travel through repeaters. Your radio still picks up every message that reaches it. Choose No filter if you don't want to limit what you send.</p>
         </details>
 <details class="faq-item">
           <summary>Does it work with Meshtastic?</summary>
-          <p>No. Meshngr talks to LoRa radios running MeshCore Companion (Bluetooth) firmware. See the official MeshCore site or web flasher for the full list of supported radios.</p>
+          <p>Yes. Meshngr connects over Bluetooth to radios running either MeshCore Companion or Meshtastic and detects the network automatically. If you already use Meshtastic, keep your existing firmware. MeshCore and Meshtastic are separate networks: Meshngr does not forward messages between them, so everyone you message needs to use the same one.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I use more than one radio?</summary>
+          <p>Yes. Meshngr for iPhone keeps up to 3 Bluetooth radios connected at once, in any mix of MeshCore and Meshtastic. Each radio has its own contacts and chats. Tap your radio at the top of Home to switch instantly, and get notifications from all connected radios. To use a fourth radio, disconnect one first.</p>
         </details>
 <details class="faq-item">
           <summary>What does it cost?</summary>
-          <p>Meshngr is a one-time purchase on the App Store (5.99 EUR or the local equivalent). There is no subscription, no account and no in-app purchases. You also need a LoRa radio running MeshCore Companion firmware, which you buy separately.</p>
+          <p>Meshngr is a one-time purchase on the App Store (5.99 EUR or the local equivalent). There is no subscription, no account and no in-app purchases. You also need a LoRa radio running MeshCore Companion or Meshtastic firmware, which you buy separately.</p>
         </details>
       </div>
     </div>
@@ -436,10 +476,12 @@
         </ul>
       </div>
       <div class="footer-col">
-        <h4>MeshCore resources</h4>
+        <h4>MeshCore &amp; Meshtastic resources</h4>
         <ul>
           <li><a href="https://meshcore.io/" target="_blank" rel="noopener">MeshCore project site (supported radios)</a></li>
           <li><a href="https://flasher.meshcore.io/" target="_blank" rel="noopener">MeshCore web flasher (Companion)</a></li>
+          <li><a href="https://meshtastic.org/" target="_blank" rel="noopener">Meshtastic project site</a></li>
+          <li><a href="https://flasher.meshtastic.org/" target="_blank" rel="noopener">Meshtastic web flasher</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore" target="_blank" rel="noopener">MeshCore GitHub</a></li>
           <li><a href="https://github.com/meshcore-dev/MeshCore/blob/main/docs/faq.md" target="_blank" rel="noopener">MeshCore FAQ & docs</a></li>
         </ul>
@@ -454,7 +496,7 @@
     </div>
     <div class="footer-bottom">
       <span>© Meshngr</span>
-      <span>Meshngr is an independent app and isn't affiliated with the MeshCore project. MeshCore is open source by its community.</span>
+      <span>Meshngr is an independent app and isn't affiliated with the MeshCore or Meshtastic projects. Both are open source projects built by their communities.</span>
     </div>
   </div>
 </footer>
