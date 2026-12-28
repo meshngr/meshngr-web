@@ -85,12 +85,10 @@
 <div class="guide-step with-shot">
     <div>
       <span class="step-num">2</span>
-      <h3>Onboard your radio (welcome wizard & pairing)</h3>
-      <p style="margin:0;color:#C5D0E3;"><a href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Install Meshngr</a> on your iPhone (or tap <em>Try without a radio (test radio)</em> to explore first). Switch your radio on, hold it next to your phone, allow Bluetooth, select it under <em>Radios nearby</em>, and tap <em>Connect</em>. Pick your display name — Meshngr keeps your radio's own settings. A MeshCore radio with none yet gets the preset for where you are (EU/UK 869.618 MHz in Europe). The first time a new radio connects, a Radio settings screen lets you check the radio name, frequency preset, Mesh region and location sharing. Tap Save or Skip — you can change all of this later in Settings.</p>
-      <p style="margin:12px 0 0;color:#C5D0E3;">Meshngr detects MeshCore and Meshtastic automatically. If your Meshtastic radio has no region yet, Meshngr asks you to choose one, such as EU_868 in Europe.</p>
-      <p style="margin:12px 0 0;color:#C5D0E3;"><strong>Using several radios?</strong> Add another radio under Radios. Your iPhone can stay connected to up to 3 Bluetooth radios at once. Meshngr remembers your radios and reconnects automatically to those with Auto-connect turned on.</p>
+      <h3>Pair your radio</h3>
+      <p style="margin:0;color:#C5D0E3;"><a href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Install Meshngr</a> on your iPhone (or try the built-in test radio first). Turn your radio on, hold it close to your phone, and follow the short welcome guide — Meshngr detects whether it's MeshCore or Meshtastic automatically and handles the setup for you. Have more than one radio? You can keep up to 3 connected at the same time.</p>
     </div>
-    <div class="phone-frame" data-bumper="yellow"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/04-wizard-pairing.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Onboard your radio (welcome wizard & pairing)" /></div></div>
+    <div class="phone-frame" data-bumper="yellow"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/04-wizard-pairing.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Pair your radio" /></div></div>
   </div>
 <div class="guide-step with-shot">
     <div>
@@ -120,8 +118,8 @@
 
   <section id="firmware" style="padding-top:36px;">
     <h2>Update your MeshCore radio</h2>
-    <p style="margin-top:16px;color:#C5D0E3;">You can update supported MeshCore radios with nRF52 chips, such as the Seeed T1000-E, directly from your iPhone over Bluetooth. Connect the radio, open <em>Settings → Radio</em> and tap <em>Check for radio update</em>. Keep the radio close to your phone until the update finishes. If an update is interrupted, you can recover the radio over Bluetooth.</p>
-    <p style="color:#C5D0E3;">On iPhone, Meshngr can check for newer Meshtastic firmware, but installing Meshtastic firmware and updating MeshCore on ESP32 radios is not available on iPhone.</p>
+    <p style="margin-top:16px;color:#C5D0E3;">You can update supported MeshCore radios, such as the Seeed T1000-E, directly from your iPhone over Bluetooth. Connect the radio, open <em>Settings → Radio</em> and tap <em>Check for radio update</em>. Keep the radio close to your phone until the update finishes. If an update is interrupted, you can recover the radio over Bluetooth.</p>
+    <p style="color:#C5D0E3;">Other radios and Meshtastic firmware are updated from a computer.</p>
   </section>
   <section style="padding-top:36px;">
     <h2>Tips for the best range</h2>
@@ -153,7 +151,6 @@
         <p>Continuous GPS tracking uses extra battery on the radio. Let Meshngr update location from your phone while the app is open (the default) so your radio lasts for days.</p>
       </details>
     </div>
-    <p class="disclaimer-note">Meshngr is an independent app and isn't affiliated with the MeshCore or Meshtastic projects. Both are open source projects built by their communities.</p>
   </section>
 </main>
 

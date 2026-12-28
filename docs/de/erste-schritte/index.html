@@ -85,12 +85,10 @@
 <div class="guide-step with-shot">
     <div>
       <span class="step-num">2</span>
-      <h3>Funkgerät in der App einrichten (Willkommensassistent & Kopplung)</h3>
-      <p style="margin:0;color:#C5D0E3;"><a href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Installiere Meshngr</a> auf dem iPhone (oder tippe <em>Ohne Funkgerät ausprobieren (Testfunkgerät)</em>, um zuerst zu schauen). Schalte das Funkgerät ein, halte es ans Telefon, erlaube Bluetooth, wähle es unter <em>Funkgeräte in der Nähe</em> und tippe <em>Verbinden</em>. Wähle deinen Anzeigenamen – Meshngr behält die Einstellungen deines Funkgeräts bei. Ein MeshCore-Funkgerät ohne Einstellungen bekommt die passende Voreinstellung für deinen Standort (EU/UK 869,618 MHz in Europa). Beim ersten Verbinden eines neuen Funkgeräts kannst du unter Funkeinstellungen Name, Frequenzvoreinstellung, Mesh-Region und Standortfreigabe prüfen. Tippe Speichern oder Überspringen – alles lässt sich später in den Einstellungen ändern.</p>
-      <p style="margin:12px 0 0;color:#C5D0E3;">Meshngr erkennt MeshCore und Meshtastic automatisch. Wenn für dein Meshtastic-Funkgerät noch keine Region eingestellt ist, fordert Meshngr dich auf, eine auszuwählen, zum Beispiel EU_868 in Deutschland.</p>
-      <p style="margin:12px 0 0;color:#C5D0E3;"><strong>Du nutzt mehrere Funkgeräte?</strong> Füge unter Funkgeräte ein weiteres hinzu. Dein iPhone kann mit bis zu 3 Bluetooth-Funkgeräten gleichzeitig verbunden bleiben. Meshngr merkt sich deine Funkgeräte und verbindet diejenigen automatisch wieder, für die Automatisch verbinden aktiviert ist.</p>
+      <h3>Funkgerät koppeln</h3>
+      <p style="margin:0;color:#C5D0E3;"><a href="https://apps.apple.com/app/meshngr/id6846440189" target="_blank" rel="noopener noreferrer">Installiere Meshngr</a> auf deinem iPhone (oder probiere zuerst das eingebaute Testradio aus). Schalte dein Funkgerät ein, halte es nah an dein Telefon und folge der kurzen Einführung – Meshngr erkennt MeshCore und Meshtastic automatisch und übernimmt die Einrichtung für dich. Du hast mehrere Funkgeräte? Du kannst bis zu 3 gleichzeitig verbinden.</p>
     </div>
-    <div class="phone-frame" data-bumper="yellow"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/04-wizard-pairing.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Funkgerät in der App einrichten (Willkommensassistent & Kopplung)" /></div></div>
+    <div class="phone-frame" data-bumper="yellow"><span class="bumper-reflect" aria-hidden="true"></span><div class="phone-screen-wrap"><img src="/assets/screens/en/04-wizard-pairing.jpg?v=20261215b" width="440" height="956" loading="lazy" alt="Funkgerät koppeln" /></div></div>
   </div>
 <div class="guide-step with-shot">
     <div>
@@ -120,8 +118,8 @@
 
   <section id="firmware" style="padding-top:36px;">
     <h2>Dein MeshCore-Funkgerät aktualisieren</h2>
-    <p style="margin-top:16px;color:#C5D0E3;">Unterstützte MeshCore-Funkgeräte mit nRF52-Chip, etwa das Seeed T1000-E, kannst du direkt von deinem iPhone aus per Bluetooth aktualisieren. Verbinde das Funkgerät, öffne <em>Einstellungen → Radio</em> und tippe auf <em>Nach Radio-Update suchen</em>. Halte das Funkgerät nah am Telefon, bis das Update abgeschlossen ist. Wird ein Update unterbrochen, kannst du das Funkgerät per Bluetooth wiederherstellen.</p>
-    <p style="color:#C5D0E3;">Auf dem iPhone kann Meshngr prüfen, ob neuere Meshtastic-Firmware verfügbar ist. Meshtastic-Firmware zu installieren und MeshCore auf ESP32-Funkgeräten zu aktualisieren ist auf dem iPhone jedoch nicht möglich.</p>
+    <p style="margin-top:16px;color:#C5D0E3;">Unterstützte MeshCore-Funkgeräte, etwa das Seeed T1000-E, kannst du direkt von deinem iPhone aus per Bluetooth aktualisieren. Verbinde das Funkgerät, öffne <em>Einstellungen → Radio</em> und tippe auf <em>Nach Radio-Update suchen</em>. Halte das Funkgerät nah am Telefon, bis das Update abgeschlossen ist. Wird ein Update unterbrochen, kannst du das Funkgerät per Bluetooth wiederherstellen.</p>
+    <p style="color:#C5D0E3;">Andere Funkgeräte und Meshtastic-Firmware werden von einem Computer aus aktualisiert.</p>
   </section>
   <section style="padding-top:36px;">
     <h2>Tipps für beste Reichweite</h2>
@@ -153,7 +151,6 @@
         <p>Dauerhaftes GPS-Tracking verbraucht Extra-Strom am Funkgerät. Lass Meshngr den Standort vom Telefon aktualisieren, solange die App offen ist (Standard) – dann hält das Funkgerät tagelang.</p>
       </details>
     </div>
-    <p class="disclaimer-note">Meshngr ist eine unabhängige App und steht in keiner Verbindung zu den Projekten MeshCore oder Meshtastic. Beide sind Open-Source-Projekte ihrer Communities.</p>
   </section>
 </main>
 
